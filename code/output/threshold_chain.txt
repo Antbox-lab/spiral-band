@@ -1,0 +1,33 @@
+=== paper I: the threshold chain, residuals ===
+
+[T1] closed-form threshold at R = 1
+     d* = 1.649924750458   (nominal 1.649924750458, diff -7.5e-14)
+     u* = -0.167907180801   (nominal -0.167907183292, diff +2.5e-09)
+     stationarity |F'| = 2.2e-07  (numerical derivative, h = 1e-7)
+
+[T2] constant-amplitude rescaling: four radii
+     R_b = 1.000000000    d* = 1.6499247505  ref = 1.6499247505  diff -7.5e-14
+     R_b = 1.253100000    d* = 1.9140525617  ref = 1.9140525617  diff +1.3e-11
+     R_b = 1.570184437    d* = 2.2645485699  ref = 2.2645485699  diff +3.4e-11
+     R_b = 2.000000000    d* = 2.7611826048  ref = 2.7611826048  diff +2.8e-11
+
+[T3] operational check: a valley's on-measure = R**(mu)
+     (the tempting G(c) = 0 criterion is polluted by the u = 0 self-root; not used)
+     mu =   0.0  k = 2  R** = 0.272419374281   valley measure = 0.272419374281   diff +1.7e-16
+     mu =   6.0  k = 2  R** = 0.234055257726   valley measure = 0.234055257726   diff +2.5e-14
+     mu =  20.0  k = 9  R** = 0.222566343741   valley measure = 0.222566343741   diff +9.6e-15
+
+[T5] long band is long: three lengths, two values of mu (residual in <#>)
+     mu= 0.0 band=[  -5.0,  5.0]  <#> = 0.544838748563   T** = 0.544838748563   diff +3.3e-16
+     mu= 0.0 band=[ -15.0, 15.0]  <#> = 0.544838748563   T** = 0.544838748563   diff +2.0e-15
+     mu= 0.0 band=[ -40.0, 40.0]  <#> = 0.544838748563   T** = 0.544838748563   diff -3.4e-14
+     mu= 0.0 band=[   0.3,  7.5]  <#> = 0.548622350983   T** = 0.544838748563   diff +3.8e-03
+     mu= 6.0 band=[  -5.0,  5.0]  <#> = 0.912815505130   T** = 0.915123130135   diff -2.3e-03
+     mu= 6.0 band=[ -15.0, 15.0]  <#> = 0.914613546322   T** = 0.915123130135   diff -5.1e-04
+     mu= 6.0 band=[ -40.0, 40.0]  <#> = 0.915337160336   T** = 0.915123130135   diff +2.1e-04
+     mu= 6.0 band=[   0.3,  7.5]  <#> = 0.915578365007   T** = 0.915123130135   diff +4.6e-04
+
+[T8] end truncation at eps = 0 is 1/6
+     arccos(1/2)/omega = 0.166666666666667   1/6 = 0.166666666666667   diff +2.8e-17
+
+elapsed 4.1 s

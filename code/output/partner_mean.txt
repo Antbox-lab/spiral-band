@@ -1,0 +1,26 @@
+=== paper II: the partner-count mean, by boundary roots ===
+    <#> = sum_k |{s0 : m_k(s0) < 0}| / band length,  rho2 = 2 + 2<#>
+
+[A] the nine-entry table (finite band [0.3,7.5] / symmetric window)
+      mu      rho2 finite    paper finite   d      rho2 sym      paper sym      d
+     0.000     3.0269794     3.0269794  -4.1e-08     3.0346899     3.0346898  +7.5e-08
+     2.000     3.2629175     3.2629174  +6.3e-08     3.2714562     3.2714562  -3.3e-08
+     4.000     3.5210267     3.5210268  -5.3e-08     3.5279782     3.5279782  -1.2e-08
+     6.000     3.7751240     3.7751240  +2.3e-08     3.7965453     3.7965452  +7.0e-08
+     7.292     3.9549992     3.9549992  +1.9e-08     3.9684359     3.9684360  -5.9e-08
+     8.050     4.0531621     4.0531620  +6.8e-08     4.0705029     4.0705030  -5.8e-08
+    10.000     4.3057420     4.3057420  +4.2e-09     4.3322089     4.3322090  -6.5e-08
+    15.000     4.9795486     4.9795486  -3.0e-08     5.0215381     5.0215382  -6.2e-08
+    20.000     5.6616086     5.6616086  -1.8e-08     5.7068926     5.7068926  -3.3e-08
+
+[B] where the mean crosses 4 (finite band, bisection on <#> = 1)
+     mu* = 7.65156   (paper: 7.65156; onset of a full valley is mu_c = 7.291687)
+
+[C] the ledger at mu = 0 (finite band): valleys open, and the band-end truncation
+     <#>(finite) = 0.5134897  (paper 0.5134897 -> rho2 3.0269794)
+     <#>(sym)    = 0.5173449  (paper 0.5173449)
+     open valleys: 15 over the band, one period = pi/omega = 0.5000
+     largest measure 0.037836, then 0.037836 ... smallest 0.012930 (truncated by a band end)
+     long-band value would be R**(0)*omega/pi = 0.544839; the two band ends shave it to the figure above
+
+elapsed 7.8 s
