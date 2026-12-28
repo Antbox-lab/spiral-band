@@ -49,3 +49,5 @@ Two conventions: entries are dated and numbered (`C` for paper I, `D` for paper 
 **E4.** Runtimes: 6.7 s / 25 s (the long internal scripts) → 4.1 s / 7.8 s (the two shipped check scripts).
 
 **E5.** The retraction lists that used to stand as a section of each paper were moved here on 2026-12-28. The papers now state the corrected value only and carry no "what was withdrawn" section; section numbering was closed up afterwards, so citations in the papers that used to point at §7 of the old numbering point here instead.
+
+**E6.** Paper II, §7: "the open bracket of paper I, L1" → "the bracket of paper I, L1". Gap ① was closed as an exact piecewise computation (C9), so no part of it is open; what remains of the bracket is an analytic check. Two reading fixes in the same paper: a stray non‑English word left in §3 ("six of seven tested cases") and a sentence break left dangling in §4.
