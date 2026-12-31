@@ -9,7 +9,7 @@ This is not a third paper. It is papers I and II in table form: every claim, the
 | | Statement | Residual | Proved in |
 |---|---|---|---|
 | **T1** | $d^\ast=\max_{\vert  u\vert \le1/a}\left[\vert \Delta(u;s_0)\vert +\sqrt{1-a^2u^2}\right]$; the direction layer collapses by monotonicity, the reduced objective is strictly concave, so the unique stationary point is the global maximum | stationarity $0$; $d^\ast$ vs an independent root‑finder $-7.5\times10^{-14}$; Hessian min. eigenvalue $+2.66$ | I §2 |
-| **T2** | $d^\ast(R_b)=R_b\,\delta^\ast\left(k'=a/(\omega R_b),\,1/R_b^2\right)$ — the substitution in **both** arguments at once | $\le9\times10^{-16}$ across four radii | I §3 |
+| **T2** | $d^\ast(R_b)=R_b\ \delta^\ast\left(k'=a/(\omega R_b),\ 1/R_b^2\right)$ — the substitution in **both** arguments at once | $\le9\times10^{-16}$ across four radii | I §3 |
 | **T3** | with $K=\omega^2/a^2$, $z=\cos\psi$: $K(1-z^2)=2z-1$, $z=\frac{\sqrt{K^2+K+1}-1}{K}$, $R^{\ast\ast}=\frac{\omega\sqrt{1-z^2}}{a^2}+\frac{\arccos z}{\omega}$ | a valley's on‑measure $=R^{\ast\ast}$: $+1.7\times10^{-16}$ ($\mu{=}0$), $+2.5\times10^{-14}$ ($\mu{=}6$), $+9.6\times10^{-15}$ ($\mu{=}20$) | I §4 |
 | **T4** | $\Phi(\psi)=\frac{2\cos\psi-1}{\sin\psi}+\psi=\pi$ has a unique root $\psi^\ast=0.323641272$; the second partner first appears at $\mu_c=7.291687055$; $\psi^\ast>\psi_\rho=0.323494145$ gives $K^\ast<\pi^2-1$, $\delta=0.0087042$ | $T^{\ast\ast}(\omega_c)=1+10^{-15}$ | I §4 |
 | **T5** | for $R\equiv1$ on a **long** band, $\bar\rho_2=2+2R^{\ast\ast}\omega/\pi$ | $[-5,5]$/$[-15,15]$/$[-40,40]$ agree to $\le3.4\times10^{-14}$ at $\mu{=}0$; at $\mu{=}6$ the residuals $-2.3\times10^{-3}/-5.1\times10^{-4}/+2.1\times10^{-4}$ decay with length and do not vanish | I §5 |
@@ -87,7 +87,7 @@ The method is T7; the table is reproduced by the script in `code/`, not transcri
 - General radius profile: an exact piecewise evaluation (two segments at most, one root find each), but no closed form.
 - No general end‑effect formula beyond T8 (a band whose two ends both cut valleys is not covered).
 - $\rho_2$ does not pass through $d^\ast$: the criterion is $\min D_2<1$, not $d^\ast<1$. L1 therefore carries no part of the count results, and the count's open edge clause is L2's, not L1's.
-- This is a tangent family on a band, not a fixed‑direction set. Where its edge count is compared with a direction‑set bound, the statement is a magnitude ($U(n)\approx1.517\,n$, i.e. $O(n)$), not an identity: the two "unit distance" objects are not the same object.
+- This is a tangent family on a band, not a fixed‑direction set. Where its edge count is compared with a direction‑set bound, the statement is a magnitude ($U(n)\approx1.517\ n$, i.e. $O(n)$), not an identity: the two "unit distance" objects are not the same object.
 
 ---
 

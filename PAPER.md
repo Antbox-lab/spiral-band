@@ -25,7 +25,7 @@ Every claim, the residual that comes with it, and the section that proves it —
 | | Statement | Residual | Proved in |
 |---|---|---|---|
 | **T1** | $d^\ast=\max_{\vert  u\vert \le1/a}\left[\vert \Delta(u;s_0)\vert +\sqrt{1-a^2u^2}\right]$; the direction layer collapses by monotonicity, the reduced objective is strictly concave, so the unique stationary point is the global maximum | stationarity $0$; $d^\ast$ vs an independent root‑finder $-7.5\times10^{-14}$; Hessian min. eigenvalue $+2.66$ | §2 |
-| **T2** | $d^\ast(R_b)=R_b\,\delta^\ast\left(k'=a/(\omega R_b),\,1/R_b^2\right)$ — the substitution in **both** arguments at once | $\le9\times10^{-16}$ across four radii | §3 |
+| **T2** | $d^\ast(R_b)=R_b\ \delta^\ast\left(k'=a/(\omega R_b),\ 1/R_b^2\right)$ — the substitution in **both** arguments at once | $\le9\times10^{-16}$ across four radii | §3 |
 | **T3** | with $K=\omega^2/a^2$, $z=\cos\psi$: $K(1-z^2)=2z-1$, $z=\frac{\sqrt{K^2+K+1}-1}{K}$, $R^{\ast\ast}=\frac{\omega\sqrt{1-z^2}}{a^2}+\frac{\arccos z}{\omega}$ | a valley's on‑measure $=R^{\ast\ast}$: $+1.7\times10^{-16}$ ($\mu{=}0$), $+2.5\times10^{-14}$ ($\mu{=}6$), $+9.6\times10^{-15}$ ($\mu{=}20$) | §4 |
 | **T4** | $\Phi(\psi)=\frac{2\cos\psi-1}{\sin\psi}+\psi=\pi$ has a unique root $\psi^\ast=0.323641272$; the second partner first appears at $\mu_c=7.291687055$; $\psi^\ast>\psi_\rho=0.323494145$ gives $K^\ast<\pi^2-1$, $\delta=0.0087042$ | $T^{\ast\ast}(\omega_c)=1+10^{-15}$ | §4 |
 | **T5** | for $R\equiv1$ on a **long** band, $\bar\rho_2=2+2R^{\ast\ast}\omega/\pi$ | $[-5,5]$/$[-15,15]$/$[-40,40]$ agree to $\le3.4\times10^{-14}$ at $\mu{=}0$; at $\mu{=}6$ the residuals $-2.3\times10^{-3}/-5.1\times10^{-4}/+2.1\times10^{-4}$ decay with length and do not vanish | §5 |
@@ -72,7 +72,7 @@ So the chain no longer carries an open gap of this kind. ① is closed as an eva
 
 ## 1. Setting
 
-One band, shared by every section below. Parameter range $s_0\in[0.3,\,7.5]$, $\Delta s=7.2$, wound with frequency $\omega=2\pi+\mu$ on a surface of revolution whose radius profile is multiplicative,
+One band, shared by every section below. Parameter range $s_0\in[0.3,\ 7.5]$, $\Delta s=7.2$, wound with frequency $\omega=2\pi+\mu$ on a surface of revolution whose radius profile is multiplicative,
 
 $$R(s)=\exp\left(0.3\sqrt{2\pi}\cdot 0.6\left[\Phi_{N}\left(\frac{s-4}{0.6}\right)-\Phi_{N}\left(\frac{-4}{0.6}\right)\right]\right),\qquad \Phi_{N}=\text{standard normal cdf},$$
 
@@ -80,7 +80,7 @@ with $R(0.3)=1$, $R(4)=1.2531$, $R(7.5)=1.570184436914$. Parameters: $R_0=1$, $k
 
 For a point $s_0$ and an integer valley index $k$, the squared distance to the $k$‑th candidate is
 
-$$D_2(u)=|v|^2+2\,v\cdot T+|T|^2,\qquad v=\Delta(u)\ \text{(along‑band offset)},\ T=T(u)\ \text{(cross‑band offset)}.$$
+$$D_2(u)=|v|^2+2\ v\cdot T+|T|^2,\qquad v=\Delta(u)\ \text{(along‑band offset)},\ T=T(u)\ \text{(cross‑band offset)}.$$
 
 A partner exists iff $\min_{|u|\le1/a}D_2(u)<1$. $D_2$ is even in the band index, which is why only non‑negative $k$ are tabulated.
 
@@ -103,7 +103,7 @@ Numbers: $d^\ast=1.649924750458$, $u^\ast=-0.167907183292$, $A^\ast=0.5274959735
 ## 3. Constant‑amplitude rescaling
 
 > **T2.** For a constant‑amplitude band of radius $R_b$, the threshold is the same function at rescaled arguments:
-> $$d^\ast(R_b)=R_b\,\delta^\ast\left(k'=a/(\omega R_b),\ 1/R_b^2\right).$$
+> $$d^\ast(R_b)=R_b\ \delta^\ast\left(k'=a/(\omega R_b),\ 1/R_b^2\right).$$
 > The substitution must be made in **both** places at once; a one‑place substitution does not hold.
 
 | $R_b$ | $d^\ast$ | residual vs. root‑finder |
@@ -136,7 +136,7 @@ The window $|u|\le1/a$ first spans one full turn at $\mu_{\rm turn}=\pi(a-2)=8.0
 ## 5. The mean over a long band
 
 > **T5.** For $R\equiv1$ the mean partner number over a **long** band is
-> $$\bar\rho_2=2+2\,\frac{R^{\ast\ast}\omega}{\pi}.$$
+> $$\bar\rho_2=2+2\ \frac{R^{\ast\ast}\omega}{\pi}.$$
 
 Long means long, and the convergence is only asymptotic in $\mu$: at $\mu=0$ the three lengths $[-5,5]$, $[-15,15]$, $[-40,40]$ agree with the formula to $\sim10^{-15}$ (the band ends then align with valley spacing), but at $\mu=6$ the residuals in $\langle N\rangle$ are $-2.3\times10^{-3}$, $-5.1\times10^{-4}$, $+2.1\times10^{-4}$ — they decay with length, they do not vanish. On the working band $[0.3,7.5]$ the formula is high by $+0.7$\% at $\mu=0$ — the two end valleys are cut in half ($k=1$ keeps $0.272419$, $k=15$ keeps $0.093094$). So the quantity $\nu:=R^{\ast\ast}\omega/\pi$ — which is $\bar\rho_2/2-1$, and which equals $T^{\ast\ast}$ of T4 — is a **translation average of a long band**, not an identity for an arbitrary band; the zero error at $\mu=0$ on some bands is the special case where the band ends align with valley spacing.
 
@@ -154,7 +154,7 @@ Long means long, and the convergence is only asymptotic in $\mu$: at $\mu=0$ the
 
 $$D_2(\pm1/a)-1=2\left(1-\cos\omega(2s_0\pm1/a)\right)\ge 0 .$$
 
-Both ends are therefore on the same side of the threshold $1$, so the number of sign changes of $D_2-1$ across $[-1/a,\,1/a]$ is even, and each admissible valley contributes two partners. □
+Both ends are therefore on the same side of the threshold $1$, so the number of sign changes of $D_2-1$ across $[-1/a,\ 1/a]$ is even, and each admissible valley contributes two partners. □
 
 The consequence is a negative result worth stating plainly: **there is no "three‑partner" case to explain, and no odd count to fit.** A count of 3 is a boundary artifact.
 
@@ -229,7 +229,7 @@ The general case still has no closed form. The route that would have given a the
 - No general end‑effect formula beyond T8 (a band whose two ends both cut valleys is not covered).
 - $\rho_2$ does not pass through $d^\ast$: the criterion is $\min D_2<1$, not $d^\ast<1$. L1 therefore carries no part of the count results, and the count's open edge clause is L2's, not L1's.
 - Two‑valuedness is asserted on the working range ($\mu\le3$, $0/361$); above that the ceiling is L2 and nothing more is claimed.
-- This is a tangent family on a band, not a fixed‑direction set. Where its edge count is compared with a direction‑set bound, the statement is a magnitude ($U(n)\approx1.517\,n$, i.e. $O(n)$), not an identity: the two "unit distance" objects are not the same object.
+- This is a tangent family on a band, not a fixed‑direction set. Where its edge count is compared with a direction‑set bound, the statement is a magnitude ($U(n)\approx1.517\ n$, i.e. $O(n)$), not an identity: the two "unit distance" objects are not the same object.
 
 ## 14. Reproduce
 

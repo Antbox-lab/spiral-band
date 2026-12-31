@@ -14,7 +14,7 @@ The whole chain — threshold, rescaling, second partner, tail equality, band me
 
 ## 1. Setting
 
-A band of parameter range $s_0\in[0.3,\,7.5]$, $\Delta s=7.2$, wound with frequency $\omega=2\pi+\mu$ on a surface of revolution whose radius profile is multiplicative,
+A band of parameter range $s_0\in[0.3,\ 7.5]$, $\Delta s=7.2$, wound with frequency $\omega=2\pi+\mu$ on a surface of revolution whose radius profile is multiplicative,
 
 $$R(s)=\exp\left(0.3\sqrt{2\pi}\cdot 0.6\left[\Phi_{N}\left(\frac{s-4}{0.6}\right)-\Phi_{N}\left(\frac{-4}{0.6}\right)\right]\right),\qquad \Phi_{N}=\text{standard normal cdf},$$
 
@@ -22,7 +22,7 @@ with $R(0.3)=1$, $R(4)=1.2531$, $R(7.5)=1.570184436914$. Parameters: $R_0=1$, $k
 
 For a point $s_0$ and an integer valley index $k$, the squared distance to the $k$‑th candidate is written
 
-$$D_2(u)=|v|^2+2\,v\cdot T+|T|^2,\qquad v=\Delta(u)\ \text{(along‑band offset)},\ T=T(u)\ \text{(cross‑band offset)}.$$
+$$D_2(u)=|v|^2+2\ v\cdot T+|T|^2,\qquad v=\Delta(u)\ \text{(along‑band offset)},\ T=T(u)\ \text{(cross‑band offset)}.$$
 
 A partner exists iff $\min_{|u|\le1/a}D_2(u)<1$. $D_2$ is even in the band index, which is why only non‑negative $k$ are tabulated below.
 
@@ -43,7 +43,7 @@ Numbers: $d^\ast=1.649924750458$, $u^\ast=-0.167907183292$, $A^\ast=0.5274959735
 ## 3. Constant‑amplitude rescaling
 
 > **T2.** For a constant‑amplitude band of radius $R_b$, the threshold is the same function at rescaled arguments:
-> $$d^\ast(R_b)=R_b\,\delta^\ast\left(k'=a/(\omega R_b),\ 1/R_b^2\right).$$
+> $$d^\ast(R_b)=R_b\ \delta^\ast\left(k'=a/(\omega R_b),\ 1/R_b^2\right).$$
 > The substitution must be made in **both** places at once; a one‑place substitution does not hold.
 
 | $R_b$ | $d^\ast$ | residual vs. root‑finder |
@@ -78,7 +78,7 @@ The window $|u|\le1/a$ first spans one full turn at $\mu_c=\pi(a-2)$; this is no
 ## 5. The mean over a long band
 
 > **T5.** For $R\equiv1$ the mean partner number over a **long** band is
-> $$\bar\rho_2=2+2\,\frac{R^{\ast\ast}\omega}{\pi}.$$
+> $$\bar\rho_2=2+2\ \frac{R^{\ast\ast}\omega}{\pi}.$$
 
 Long means long, and the convergence is only asymptotic in $\mu$: at $\mu=0$ the three lengths $[-5,5]$, $[-15,15]$, $[-40,40]$ agree with the formula to $\sim10^{-15}$ (the band ends then align with valley spacing), but at $\mu=6$ the residuals in $\langle N\rangle$ are $-2.3\times10^{-3}$, $-5.1\times10^{-4}$, $+2.1\times10^{-4}$ — they decay with length, they do not vanish. On the working band $[0.3,7.5]$ the formula is high by $+0.7$\% at $\mu=0$ — the two end valleys are cut in half ($k=1$ keeps $0.272419$, $k=15$ keeps $0.093094$). So $T^{\ast\ast}$ is a **translation average of a long band**, not an identity for an arbitrary band; the zero error at $\mu=0$ on some bands is the special case where the band ends align with valley spacing.
 
