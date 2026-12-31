@@ -21,9 +21,9 @@ Each writes a copy of its output to `output/` (`threshold_chain.txt`, `partner_m
 
 `check_partner_mean.py` — paper II
 
-- **[A]** the nine-entry table, finite band $[0.3,7.5]$ and symmetric window, each $\bar\rho_2=2+2\langle\#\rangle$ next to its paper value.
-- **[B]** $\mu^*$ where $\langle\#\rangle$ crosses $1$ (finite band), by bisection — it returns $7.65156$, the paper's value; $\mu_c=7.291687$ is a different number (onset of one *full* valley).
-- **[C]** the $\mu=0$ ledger: $\langle\#\rangle$ in both windows, the number of open valleys, the per-valley measures, and the band-end truncation that keeps the finite-band figure $0.5134897$ below the long-band $R^{**}\omega/\pi=0.544839$.
+- **[A]** the nine-entry table, finite band $[0.3,7.5]$ and symmetric window, each $\bar\rho_2=2+2\langle N\rangle$ next to its paper value.
+- **[B]** $\mu^*$ where $\langle N\rangle$ crosses $1$ (finite band), by bisection — it returns $7.65156$, the paper's value; $\mu_c=7.291687$ is a different number (onset of one *full* valley).
+- **[C]** the $\mu=0$ ledger: $\langle N\rangle$ in both windows, the number of open valleys, the per-valley measures, and the band-end truncation that keeps the finite-band figure $0.5134897$ below the long-band $R^{**}\omega/\pi=0.544839$.
 
 Method: no grid search over the count. The on-set of valley $k$ is located as the roots of $m_k(s_0)=0$ (`brentq`), and only the bracketing sample grid is used — so the residuals above are root-finder accuracy, not discretisation error.
 

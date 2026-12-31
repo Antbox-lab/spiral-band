@@ -22,19 +22,19 @@ Two conventions: entries are dated and numbered (`C` for paper I, `D` for paper 
 
 **C8.** "Global strict concavity upgrades the general‑$R$ threshold to a theorem" — **tested and rejected.** $|\Delta|''$ diverges at the chord‑vanishing points $s_0=k\pi/\omega$, so $F''$ is not everywhere negative. What survives is the two‑sided bracket (L1), not a theorem for general $R$.
 
-**C9.** "Gap ① stays a bracket" — **superseded.** The bracket $D_0\le d^*\le D_2$ is kept only as an analytic check; the value itself is now computed exactly. The window $|u|\le1/a$ ($0.4386$) is shorter than one valley spacing ($\pi/\omega=0.5$), so the objective splits into at most two segments with one stationary point each; each is solved by a one‑dimensional root find to $10^{-15}$, matching a dense $1201$‑point scan to $1.5\times10^{-9}$ over 201 points ($2.5\times10^{-9}$ absolute). The cusps that killed global concavity sit at segment endpoints, which is what makes the split exact. What this is **not**: a closed form (none exists for general $R$) and not a proof — a positive‑curvature sliver next to each cusp covers $0.3\%$ of sampled segment interior, so the exactness is numerical. Bracket width re‑measured $1.738\times10^{-3}$ ($0.0896\%$ at $s_0\approx3.99$); the earlier $0.0892\%$ came from a slightly different $s_0$ grid and is not quoted any more.
+**C9.** "Gap ① stays a bracket" — **superseded.** The bracket $D_0\le d^*\le D_2$ is kept only as an analytic check; the value itself is now computed exactly. The window $|u|\le1/a$ ($0.4386$) is shorter than one valley spacing ($\pi/\omega=0.5$), so the objective splits into at most two segments with one stationary point each; each is solved by a one‑dimensional root find to $10^{-15}$, matching a dense $1201$‑point scan to $1.5\times10^{-9}$ over 201 points ($2.5\times10^{-9}$ absolute). The cusps that killed global concavity sit at segment endpoints, which is what makes the split exact. What this is **not**: a closed form (none exists for general $R$) and not a proof — a positive‑curvature sliver next to each cusp covers $0.3$\% of sampled segment interior, so the exactness is numerical. Bracket width re‑measured $1.738\times10^{-3}$ ($0.0896$\% at $s_0\approx3.99$); the earlier $0.0892$\% came from a slightly different $s_0$ grid and is not quoted any more.
 
 **C10.** Naming — the written name is `spiral-band` throughout. The Chinese in‑work name "卍螺旋" stays in book 15 (and in `发布说明.md`, which is the Chinese page); neither paper and neither English front page carries the mark, and `README.md` gains one provenance line saying what it names (a fourfold orthogonal double‑arm structure, nothing else). The release note's title loses its bracket. No file name, directory, or archive name changed, and `C-卍-1` stays the identifier it is in the book.
 
 ## 2026-12-28 — paper II
 
-**D1.** "The mean is $3.027123$ / $3.022090$" (two earlier values) — **biased low by $0.48\%$ / $0.73\%$.** Cause: $s_0$ and $u$ were decoupled, so the radius was held fixed while the phase swept, and $R$ drifts $O(\pi/\omega\cdot R'/R)\approx0.15$ within one phase period. Replaced by $3.03469$ / $3.02698$.
+**D1.** "The mean is $3.027123$ / $3.022090$" (two earlier values) — **biased low by $0.48$\% / $0.73$\%.** Cause: $s_0$ and $u$ were decoupled, so the radius was held fixed while the phase swept, and $R$ drifts $O(\pi/\omega\cdot R'/R)\approx0.15$ within one phase period. Replaced by $3.03469$ / $3.02698$.
 
 **D2.** "Midpoint indicator plus a $(r-\text{mid})$ correction" — **wrong by half a cell per root**, $+4\times10^{-3}$ on the mean. Correct form: interval lengths paired with their entering/leaving direction.
 
 **D3.** "At $\mu=20$ the grid is too coarse, so the mean is low by $0.005$–$0.021$" — **false diagnosis.** It was the finite‑window vs symmetric‑window difference: on the same function with $N=1500$ vs $28385$ sampling, the two agree to $4\times10^{-5}$.
 
-**D4.** "The endpoint deficit is $-0.005032$" — corrected to $-0.007664$ ($-0.25\%$).
+**D4.** "The endpoint deficit is $-0.005032$" — corrected to $-0.007664$ ($-0.25$\%).
 
 **D5.** "A 400‑point sample gives $2.945$, so the mean dips there" — **2.1 SE downward fluctuation.** The true value on that range is $3.0523\pm0.0091$, and the share‑of‑roots claim was $+0.033$ where the true difference is $-0.0157$.
 
@@ -42,7 +42,7 @@ Two conventions: entries are dated and numbered (`C` for paper I, `D` for paper 
 
 **E1.** Paper I, T3: the constant was written $K=R^{**}\omega$, which makes the two definitions close on each other. Corrected to $K=\omega^2/a^2$, fixed by $\omega$ alone. Check: $R^{**}(0)=0.272419374281$ against a single valley's on‑measure, $1.7\times10^{-16}$; $K^*=\omega_c^2/a^2=8.860900200914$, digit for digit the $K^*$ of T4.
 
-**E2.** Paper I, T5: "$10^{-15}$ on three band lengths" was a $\mu=0$ statement only. At $\mu=6$ the residuals are $-2.3\times10^{-3}$, $-5.1\times10^{-4}$, $+2.1\times10^{-4}$ — decaying in length, not vanishing. Working band $[0.3,7.5]$ sits $+0.7\%$ high at $\mu=0$.
+**E2.** Paper I, T5: "$10^{-15}$ on three band lengths" was a $\mu=0$ statement only. At $\mu=6$ the residuals are $-2.3\times10^{-3}$, $-5.1\times10^{-4}$, $+2.1\times10^{-4}$ — decaying in length, not vanishing. Working band $[0.3,7.5]$ sits $+0.7$\% high at $\mu=0$.
 
 **E3.** Paper II, §4: the three‑length agreement with the closed form was stated as a general identity; it holds at $\mu=0$ where band ends align with valley spacing, and elsewhere only improves with length.
 

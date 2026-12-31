@@ -10,9 +10,9 @@ ANTBOX LAB 知 & 珩 丨 2026-12-28
 
 For the band of paper I, the number of unit‑distance partners of a point is
 
-$$\rho_2=2+2\cdot\mathbf{1}\left\{\min_{|u|\le1/a}D_2(u)<1\right\},$$
+$$\rho_2=2+2\cdot\mathbf{1}\left\lbrace\min_{|u|\le1/a}D_2(u)<1\right\rbrace,$$
 
-so it is **even**, by an endpoint argument, and on the working range it takes exactly the two values $\{2,4\}$. The mean over a band is obtained by locating, for each valley index $k$, the roots of $m_k(s_0)=0$ — no grid, no sampling, no argmax — and is reported as a nine‑entry table with $10^{-6}$‑level agreement against a grid method and $\le0.33$ standard errors against a Monte‑Carlo baseline.
+so it is **even**, by an endpoint argument, and on the working range it takes exactly the two values $\lbrace2,4\rbrace$. The mean over a band is obtained by locating, for each valley index $k$, the roots of $m_k(s_0)=0$ — no grid, no sampling, no argmax — and is reported as a nine‑entry table with $10^{-6}$‑level agreement against a grid method and $\le0.33$ standard errors against a Monte‑Carlo baseline.
 
 ## 1. Setup
 
@@ -32,7 +32,7 @@ The consequence is a negative result worth stating plainly: **there is no "three
 
 ## 3. Two values on the working range
 
-> **Lemma (two‑valued).** For $\mu\le3$, $\rho_2\in\{2,4\}$ on the whole band.
+> **Lemma (two‑valued).** For $\mu\le3$, $\rho_2\in\lbrace2,4\rbrace$ on the whole band.
 
 Measured on a 360‑point grid plus both ends: $0/361$ violations, i.e. every point either has its own valley admissible and nothing else, or has a second valley too. For larger $\mu$ the ceiling rises:
 
@@ -42,13 +42,13 @@ Six of seven tested cases obey L2 exactly; the seventh is forced early by an edg
 
 ## 4. The mean, by boundary roots
 
-> **T7.** $\displaystyle\langle\#\rangle=\sum_k\frac{\left|\{s_0:\ m_k(s_0)<0\}\right|}{\Delta s},\qquad m_k(s_0)=\min_{|u|\le1/a}D_2(u)-1,$
+> **T7.** $\displaystyle\langle N\rangle=\sum_k\frac{\left|\lbrace s_0:\ m_k(s_0)<0\rbrace\right|}{\Delta s},\qquad m_k(s_0)=\min_{|u|\le1/a}D_2(u)-1,$
 > where $m_k(s_0)=0$ is solved by bracketed root‑finding, and the measure of each sign interval is summed with its **direction** (entering vs leaving), not by counting grid midpoints.
 
 Per‑valley admissibility is monotone in $s_0$ except at phase boundaries, so each root list is a finite, sorted set; the total cost is $7.8$ s for the nine‑entry table on one core. Self‑checks:
 
-- $R\equiv1$ on $[-5,5]$, $[-15,15]$, $[-40,40]$: agrees with $\bar\rho_2=2+2R^{**}\omega/\pi$ to $1.0\times10^{-15}$ **at $\mu=0$** — three band lengths, not one. At $\mu=6$ the same three lengths differ by $-2.3\times10^{-3}$, $-5.1\times10^{-4}$, $+2.1\times10^{-4}$ in $\langle\#\rangle$: the agreement is an alignment coincidence at $\mu=0$, and elsewhere it only improves with length.
-- On the working band $[0.3,7.5]$ it is high by $+0.7\%$ at $\mu=0$, and the excess is fully accounted for by the two half‑valleys ($k=1$ keeps $0.272419$, $k=15$ keeps $0.093094$), which is why paper I, T5 states the mean as a long-band average.
+- $R\equiv1$ on $[-5,5]$, $[-15,15]$, $[-40,40]$: agrees with $\bar\rho_2=2+2R^{**}\omega/\pi$ to $1.0\times10^{-15}$ **at $\mu=0$** — three band lengths, not one. At $\mu=6$ the same three lengths differ by $-2.3\times10^{-3}$, $-5.1\times10^{-4}$, $+2.1\times10^{-4}$ in $\langle N\rangle$: the agreement is an alignment coincidence at $\mu=0$, and elsewhere it only improves with length.
+- On the working band $[0.3,7.5]$ it is high by $+0.7$\% at $\mu=0$, and the excess is fully accounted for by the two half‑valleys ($k=1$ keeps $0.272419$, $k=15$ keeps $0.093094$), which is why paper I, T5 states the mean as a long-band average.
 - Against the grid method: $\le4.4\times10^{-4}$; against the Monte‑Carlo baseline (2000 points): $\le0.33$ SE.
 
 ## 5. The table

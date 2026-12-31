@@ -12,7 +12,7 @@ ANTBOX LAB 知 & 珩 丨 2026-12-31
 
 A band of spirals wound on a surface of revolution has a *threshold*: the largest displacement along the band that still lets a point find a partner on the band. We compute it exactly. The threshold is a one‑dimensional maximum, the direction layer collapses by monotonicity, the remaining function is strictly concave, and the value is algebraic in the band parameters to machine precision (residuals $10^{-14}$–$10^{-11}$, no parameter is fitted). The same computation, rescaled, covers constant‑amplitude bands of every radius, and the appearance of a second partner has its own closed form, $\Phi(\psi)=\pi$, whose root sits $8.7\times10^{-3}$ below $\pi^2-1$.
 
-The count of partners is then not an experiment either. It is $\rho_2=2+2\cdot\mathbf 1\{\min_{|u|\le1/a}D_2(u)<1\}$: **even by an endpoint argument**, taking exactly the two values $\{2,4\}$ on the working range, and averaged over a band by locating the roots of $m_k(s_0)=0$ — no grid, no sampling, no argmax — reported as a nine‑entry table with $10^{-6}$‑level agreement against a grid method and $\le0.33$ standard errors against a Monte‑Carlo baseline.
+The count of partners is then not an experiment either. It is $\rho_2=2+2\cdot\mathbf 1\lbrace\min_{|u|\le1/a}D_2(u)<1\rbrace$: **even by an endpoint argument**, taking exactly the two values $\lbrace2,4\rbrace$ on the working range, and averaged over a band by locating the roots of $m_k(s_0)=0$ — no grid, no sampling, no argmax — reported as a nine‑entry table with $10^{-6}$‑level agreement against a grid method and $\le0.33$ standard errors against a Monte‑Carlo baseline.
 
 The whole chain — threshold, rescaling, second partner, tail equality, evenness, two‑valuedness, band mean, end effect — is carried by equations, and the numerics report residuals only. **Of the eight results, two (T1, T6) carry a pencil proof; the other six are closed forms with a residual reproducible from `code/`** — §0.1 grades each one and §0.2 closes each gap; this is not a claim of eight theorems. The corrections that produced these numbers are logged in `CHANGELOG.md`.
 
@@ -30,7 +30,7 @@ Every claim, the residual that comes with it, and the section that proves it —
 | **T4** | $\Phi(\psi)=\frac{2\cos\psi-1}{\sin\psi}+\psi=\pi$ has a unique root $\psi^*=0.323641272$; the second partner first appears at $\mu_c=7.291687055$; $\psi^*>\psi_\rho=0.323494145$ gives $K^*<\pi^2-1$, $\delta=0.0087042$ | $T^{**}(\omega_c)=1+10^{-15}$ | §4 |
 | **T5** | for $R\equiv1$ on a **long** band, $\bar\rho_2=2+2R^{**}\omega/\pi$ | $[-5,5]$/$[-15,15]$/$[-40,40]$ agree to $\le3.4\times10^{-14}$ at $\mu{=}0$; at $\mu{=}6$ the residuals $-2.3\times10^{-3}/-5.1\times10^{-4}/+2.1\times10^{-4}$ decay with length and do not vanish | §5 |
 | **T6** | when the radius stops changing ($R_0=R_\varepsilon$), $D_2$ is term‑by‑term identical, so $d^*_{\rm tail}=2.264548570$ is an identity, not an approximation | $7.6\times10^{-9}$, the root‑finder's own tolerance | §6 |
-| **T7** | $\displaystyle\langle\#\rangle=\sum_k\frac{\left|\{s_0:\ m_k(s_0)<0\}\right|}{\Delta s}$, $m_k(s_0)=\min_{| u|\le1/a}D_2(u)-1$ — boundary roots, no grid, no sampling, no argmax | nine‑entry table (§9); vs a grid method $\le4.4\times10^{-4}$; vs Monte‑Carlo $\le0.33$ SE; vs T5 $10^{-15}$ at $\mu{=}0$ | §9 |
+| **T7** | $\displaystyle\langle N\rangle=\sum_k\frac{\left|\lbrace s_0:\ m_k(s_0)<0\rbrace\right|}{\Delta s}$, $m_k(s_0)=\min_{| u|\le1/a}D_2(u)-1$ — boundary roots, no grid, no sampling, no argmax | nine‑entry table (§9); vs a grid method $\le4.4\times10^{-4}$; vs Monte‑Carlo $\le0.33$ SE; vs T5 $10^{-15}$ at $\mu{=}0$ | §9 |
 | **T8** | $\delta_W(\varepsilon)=\varepsilon+\frac1\omega\arccos\frac{R_0^2+R_\varepsilon^2+a^2\varepsilon^2-1}{2R_0R_\varepsilon}$, and $\delta_W(0)=1/6$ | matches the located root to $10^{-9}$; window‑aware criterion $0/300$ | §10 |
 
 Two lemmas sit off this table by construction: **evenness** (§7, pencil) and **two‑valuedness on the working range** (§8, $0/361$ violations), with the one‑sided ceiling **L2** (§8) and the analytic bracket **L1** (§11).
@@ -47,7 +47,7 @@ The rows above carry three different kinds of backing, and they are not intercha
 | **T4** | numerical — unique root, $T^{**}(\omega_c)=1+10^{-15}$ | C3: $\mu_{\rm turn}=\pi(a-2)=8.0435$ was read as a count boundary and is not one; $7.291687055$ is the true onset | closed |
 | **T5** | numerical, and at $\mu>0$ the agreement is a decay with length, not an identity | C7, E2, E3: "strict upper bound" and "identity on three lengths" were both retracted — at $\mu=0$ the agreement is a band‑end alignment | closed **as a length‑decay statement**; it is not an identity at $\mu>0$ |
 | **T6** | pencil — term‑by‑term identity when $R_0=R_\varepsilon$; numerical — $7.6\times10^{-9}$, the solver's own tolerance | C5: $2.2645661696$ was a rounding artefact of a two‑decimal $R_b$ | closed |
-| **T7** | numerical — boundary roots, no grid, no sampling, no argmax | D1, D2, D3: the mean was biased low by $0.48\%$–$0.73\%$ through decoupled $s_0,u$; the midpoint indicator was off by half a cell per root | closed on its own terms; it inherits L2's edge clause |
+| **T7** | numerical — boundary roots, no grid, no sampling, no argmax | D1, D2, D3: the mean was biased low by $0.48$\%–$0.73$\% through decoupled $s_0,u$; the midpoint indicator was off by half a cell per root | closed on its own terms; it inherits L2's edge clause |
 | **T8** | numerical — window‑aware criterion, $0/300$, matched to the located root to $10^{-9}$ | D4: endpoint deficit $-0.005032\to-0.007664$ | closed; a band whose two ends both cut valleys is not covered |
 | **evenness** (§7) | **pencil** — both window ends lie on the same side of the threshold, so the sign changes are even | none | closed |
 | **two‑valued** (§8) | numerical — $0/361$ violations for $\mu\le3$ | none | closed on the working range only |
@@ -60,7 +60,7 @@ Two different ledgers are needed, and they should not be read into each other. �
 
 | Gap | What was missing | Terminal state | Where it ended |
 |---|---|---|---|
-| **①** | a closed form for $d^*(s_0)$ at a general radius profile $R$ | **closed as an exact piecewise evaluation** — no closed form exists and none is claimed; the value is computed exactly: the window $|u|\le1/a$ ($0.4386$) is shorter than one valley spacing ($\pi/\omega=0.5$), so at most two segments per point, one stationary point per segment, each solved by a one‑dimensional root find to $10^{-15}$, and $1.5\times10^{-9}$ against a dense scan over 201 points. The analytic bracket $D_0\le d^*\le D_2$ is kept as a check ($1.738\times10^{-3}$, $0.0896\%$, upper end within $5.7\times10^{-7}$) | L1 (§11). The route to a theorem — global strict concavity of the reduced objective in $s_0$ — was tested and rejected (C8): $|\Delta|''$ diverges at the chord‑vanishing points $s_0=k\pi/\omega$. Those cusps are pinned to segment endpoints, which is what makes the piecewise route exact; a positive‑curvature sliver next to the cusp ($0.3\%$ of sampled points) means this is certified numerically, not proved (C9) |
+| **①** | a closed form for $d^*(s_0)$ at a general radius profile $R$ | **closed as an exact piecewise evaluation** — no closed form exists and none is claimed; the value is computed exactly: the window $|u|\le1/a$ ($0.4386$) is shorter than one valley spacing ($\pi/\omega=0.5$), so at most two segments per point, one stationary point per segment, each solved by a one‑dimensional root find to $10^{-15}$, and $1.5\times10^{-9}$ against a dense scan over 201 points. The analytic bracket $D_0\le d^*\le D_2$ is kept as a check ($1.738\times10^{-3}$, $0.0896$\%, upper end within $5.7\times10^{-7}$) | L1 (§11). The route to a theorem — global strict concavity of the reduced objective in $s_0$ — was tested and rejected (C8): $|\Delta|''$ diverges at the chord‑vanishing points $s_0=k\pi/\omega$. Those cusps are pinned to segment endpoints, which is what makes the piecewise route exact; a positive‑curvature sliver next to the cusp ($0.3$\% of sampled points) means this is certified numerically, not proved (C9) |
 | **②** | a band whose ends cut through valleys | **closed** | T8 (§10): $\delta_W(\varepsilon)$ closed form, $\delta_W(0)=1/6$, matched to the located root to $10^{-9}$. The two columns of §9 are the two windows, and their difference at $\mu=0$ is the endpoint deficit of D4 |
 | **③** | where the second partner first appears, as a criterion | **closed as a bookkeeping rule, not as one number** | The three criticals are now kept apart — $\mu_c=7.291687055$ (a full valley just admissible), the measure criterion, and the mean crossing $4$ at $7.65156$. Per‑point onset oscillates with phase and is not used as a criterion |
 | **④** | the value $2.945$ once quoted for $\bar\rho_2$ on one segment | **closed as a sampling fluctuation** | D5: a $400$‑point sample $2.1$ SE below the value on that range, $3.0523\pm0.0091$ |
@@ -74,7 +74,7 @@ So the chain no longer carries an open gap of this kind. ① is closed as an eva
 
 One band, shared by every section below. Parameter range $s_0\in[0.3,\,7.5]$, $\Delta s=7.2$, wound with frequency $\omega=2\pi+\mu$ on a surface of revolution whose radius profile is multiplicative,
 
-$$R(s)=\exp\!\left(0.3\sqrt{2\pi}\cdot 0.6\left[\Phi_{\!N}\!\left(\frac{s-4}{0.6}\right)-\Phi_{\!N}\!\left(\frac{-4}{0.6}\right)\right]\right),\qquad \Phi_{\!N}=\text{standard normal cdf},$$
+$$R(s)=\exp\left(0.3\sqrt{2\pi}\cdot 0.6\left[\Phi_{N}\left(\frac{s-4}{0.6}\right)-\Phi_{N}\left(\frac{-4}{0.6}\right)\right]\right),\qquad \Phi_{N}=\text{standard normal cdf},$$
 
 with $R(0.3)=1$, $R(4)=1.2531$, $R(7.5)=1.570184436914$. Parameters: $R_0=1$, $k=0.7258$, $a=4.560335895951$, $1/a=0.219282$. The admissibility window is $|u|\le 1/a$.
 
@@ -103,7 +103,7 @@ Numbers: $d^*=1.649924750458$, $u^*=-0.167907183292$, $A^*=0.527495973514$, $x^*
 ## 3. Constant‑amplitude rescaling
 
 > **T2.** For a constant‑amplitude band of radius $R_b$, the threshold is the same function at rescaled arguments:
-> $$d^*(R_b)=R_b\,\delta^*\!\left(k'=a/(\omega R_b),\;1/R_b^2\right).$$
+> $$d^*(R_b)=R_b\,\delta^*\left(k'=a/(\omega R_b),\ 1/R_b^2\right).$$
 > The substitution must be made in **both** places at once; a one‑place substitution does not hold.
 
 | $R_b$ | $d^*$ | residual vs. root‑finder |
@@ -138,7 +138,7 @@ The window $|u|\le1/a$ first spans one full turn at $\mu_{\rm turn}=\pi(a-2)=8.0
 > **T5.** For $R\equiv1$ the mean partner number over a **long** band is
 > $$\bar\rho_2=2+2\,\frac{R^{**}\omega}{\pi}.$$
 
-Long means long, and the convergence is only asymptotic in $\mu$: at $\mu=0$ the three lengths $[-5,5]$, $[-15,15]$, $[-40,40]$ agree with the formula to $\sim10^{-15}$ (the band ends then align with valley spacing), but at $\mu=6$ the residuals in $\langle\#\rangle$ are $-2.3\times10^{-3}$, $-5.1\times10^{-4}$, $+2.1\times10^{-4}$ — they decay with length, they do not vanish. On the working band $[0.3,7.5]$ the formula is high by $+0.7\%$ at $\mu=0$ — the two end valleys are cut in half ($k=1$ keeps $0.272419$, $k=15$ keeps $0.093094$). So the quantity $\nu:=R^{**}\omega/\pi$ — which is $\bar\rho_2/2-1$, and which equals $T^{**}$ of T4 — is a **translation average of a long band**, not an identity for an arbitrary band; the zero error at $\mu=0$ on some bands is the special case where the band ends align with valley spacing.
+Long means long, and the convergence is only asymptotic in $\mu$: at $\mu=0$ the three lengths $[-5,5]$, $[-15,15]$, $[-40,40]$ agree with the formula to $\sim10^{-15}$ (the band ends then align with valley spacing), but at $\mu=6$ the residuals in $\langle N\rangle$ are $-2.3\times10^{-3}$, $-5.1\times10^{-4}$, $+2.1\times10^{-4}$ — they decay with length, they do not vanish. On the working band $[0.3,7.5]$ the formula is high by $+0.7$\% at $\mu=0$ — the two end valleys are cut in half ($k=1$ keeps $0.272419$, $k=15$ keeps $0.093094$). So the quantity $\nu:=R^{**}\omega/\pi$ — which is $\bar\rho_2/2-1$, and which equals $T^{**}$ of T4 — is a **translation average of a long band**, not an identity for an arbitrary band; the zero error at $\mu=0$ on some bands is the special case where the band ends align with valley spacing.
 
 ## 6. The tail is an identity
 
@@ -160,7 +160,7 @@ The consequence is a negative result worth stating plainly: **there is no "three
 
 ## 8. Two values on the working range
 
-> **Lemma (two‑valued).** For $\mu\le3$, $\rho_2\in\{2,4\}$ on the whole band.
+> **Lemma (two‑valued).** For $\mu\le3$, $\rho_2\in\lbrace2,4\rbrace$ on the whole band.
 
 Measured on a 360‑point grid plus both ends: $0/361$ violations, i.e. every point either has its own valley admissible and nothing else, or has a second valley too. For larger $\mu$ the ceiling rises:
 
@@ -170,13 +170,13 @@ Six of seven tested cases obey L2 exactly; the seventh is forced early by an edg
 
 ## 9. The mean, by boundary roots
 
-> **T7.** $\displaystyle\langle\#\rangle=\sum_k\frac{\left|\{s_0:\ m_k(s_0)<0\}\right|}{\Delta s},\qquad m_k(s_0)=\min_{|u|\le1/a}D_2(u)-1,$
+> **T7.** $\displaystyle\langle N\rangle=\sum_k\frac{\left|\lbrace s_0:\ m_k(s_0)<0\rbrace\right|}{\Delta s},\qquad m_k(s_0)=\min_{|u|\le1/a}D_2(u)-1,$
 > where $m_k(s_0)=0$ is solved by bracketed root‑finding, and the measure of each sign interval is summed with its **direction** (entering vs leaving), not by counting grid midpoints.
 
 Per‑valley admissibility is monotone in $s_0$ except at phase boundaries, so each root list is a finite, sorted set; the total cost is $7.8$ s for the nine‑entry table on one core. Self‑checks:
 
-- $R\equiv1$ on $[-5,5]$, $[-15,15]$, $[-40,40]$: agrees with $\bar\rho_2=2+2R^{**}\omega/\pi$ to $1.0\times10^{-15}$ **at $\mu=0$** — three band lengths, not one. At $\mu=6$ the same three lengths differ by $-2.3\times10^{-3}$, $-5.1\times10^{-4}$, $+2.1\times10^{-4}$ in $\langle\#\rangle$: the agreement is an alignment coincidence at $\mu=0$, and elsewhere it only improves with length.
-- On the working band $[0.3,7.5]$ it is high by $+0.7\%$ at $\mu=0$, and the excess is fully accounted for by the two half‑valleys ($k=1$ keeps $0.272419$, $k=15$ keeps $0.093094$), which is why T5 (§5) states the mean as a long‑band average.
+- $R\equiv1$ on $[-5,5]$, $[-15,15]$, $[-40,40]$: agrees with $\bar\rho_2=2+2R^{**}\omega/\pi$ to $1.0\times10^{-15}$ **at $\mu=0$** — three band lengths, not one. At $\mu=6$ the same three lengths differ by $-2.3\times10^{-3}$, $-5.1\times10^{-4}$, $+2.1\times10^{-4}$ in $\langle N\rangle$: the agreement is an alignment coincidence at $\mu=0$, and elsewhere it only improves with length.
+- On the working band $[0.3,7.5]$ it is high by $+0.7$\% at $\mu=0$, and the excess is fully accounted for by the two half‑valleys ($k=1$ keeps $0.272419$, $k=15$ keeps $0.093094$), which is why T5 (§5) states the mean as a long‑band average.
 - Against the grid method: $\le4.4\times10^{-4}$; against the Monte‑Carlo baseline (2000 points): $\le0.33$ SE.
 
 ### The table
@@ -209,11 +209,11 @@ That value matches the numerically located root to $10^{-9}$, and the window‑a
 
 ## 11. The general radius profile: exact piecewise, no closed form
 
-> **L1.** $D_0\le d^*\le D_2$, where $D_0=g(R_{\rm eff})$ uses the geometric mean $R_{\rm eff}=\sqrt{R_1R_0}$ and $D_2$ adds the $\Delta R^2$ correction. On the working band the bracket is $1.738\times10^{-3}$ wide, i.e. $0.0896\%$ of $d^*$ at $s_0\approx3.99$; taking the upper end costs a relative error $\le5.7\times10^{-7}$ in $D_2$.
+> **L1.** $D_0\le d^*\le D_2$, where $D_0=g(R_{\rm eff})$ uses the geometric mean $R_{\rm eff}=\sqrt{R_1R_0}$ and $D_2$ adds the $\Delta R^2$ correction. On the working band the bracket is $1.738\times10^{-3}$ wide, i.e. $0.0896$\% of $d^*$ at $s_0\approx3.99$; taking the upper end costs a relative error $\le5.7\times10^{-7}$ in $D_2$.
 
 The bracket is an analytic check, not the value: the value itself is computed exactly, not bracketed. The window is shorter than a valley spacing, so the objective splits into at most two segments with one stationary point each, and the segment maximum equals $d^*$ up to $1.5\times10^{-9}$ against a dense scan (201 points).
 
-The general case still has no closed form. The route that would have given a theorem — global strict concavity of the reduced objective in $s_0$ — was tested and rejected (C8): $|\Delta|''$ diverges at the chord‑vanishing points $s_0=k\pi/\omega$, so $F''$ is not everywhere negative. Those cusps sit at segment endpoints, which is why the piecewise route is exact; the segment interior carries a positive‑curvature sliver next to each cusp ($0.3\%$ of sampled points), so the exactness is numerical, not a proof, and it is written that way (C9).
+The general case still has no closed form. The route that would have given a theorem — global strict concavity of the reduced objective in $s_0$ — was tested and rejected (C8): $|\Delta|''$ diverges at the chord‑vanishing points $s_0=k\pi/\omega$, so $F''$ is not everywhere negative. Those cusps sit at segment endpoints, which is why the piecewise route is exact; the segment interior carries a positive‑curvature sliver next to each cusp ($0.3$\% of sampled points), so the exactness is numerical, not a proof, and it is written that way (C9).
 
 ## 12. How to cite these numbers
 
