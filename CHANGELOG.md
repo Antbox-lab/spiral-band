@@ -32,6 +32,14 @@ Two conventions: entries are dated and numbered (`C` for paper I, `D` for paper 
 
 **C12.** "Concavity of T1 survives past $\mu_\pi$" — **false.** $\max_{|u|\le1/a}G''$ crosses zero at $\mu=29.4725$ ($u=-0.19347$); at $\mu=30$ it is $+37.59$ at $u=-0.19371$, and at $\mu=100$, $+5620.9$ at $u=-0.08866$. So $\mu_\pi=22.370$ is sufficient, not necessary: $\mu_\pi\le\mu\le29.4725$ stays concave with no pen proof, and for $\mu\gt\pi(3a-2)=36.70$ the failure is a one-line derivation — at $u=-3\pi/\omega$ one has $\sin=1$ and $G''\ge\frac{\omega^2}{2}-\frac{a^2}{(1-9\pi^2a^2/\omega^2)^{3/2}}\gt0$.
 
+**C12, withdrawn the same day.** The crossing above was measured on $G(u)=-2\sin(\omega u/2)+\sqrt{1-a^2u^2}$. That expression equals the objective only while $\sin(\omega u/2)\le0$ on the whole window, i.e. only for $\mu\le\mu_\pi$; for $\mu\gt\mu_\pi$ the term $2\vert \sin\vert$ changes sign near $u=-1/a$ and $G$ is not the objective any more, so a positive $\max G''$ there says nothing about it. The numbers $-0.19347$, $+37.59$, $+5620.9$ and the crossing point $\mu=29.4725$ are withdrawn. Replaced by C13.
+
+**C13.** "Concavity of the objective needs $\mu\lt\mu_\pi$" — **false: the objective is piecewise strictly concave for every $\mu$.** $\vert \Delta\vert =2\vert \sin(\omega u/2)\vert$ has upward cusps at $u=-2k\pi/\omega$; on each smooth piece $\vert \sin\vert ''=-\vert \sin\vert$, hence
+$$F''(u)=-\frac{\omega^2}{2}\left\vert \sin\frac{\omega u}{2}\right\vert -\frac{a^2}{(1-a^2u^2)^{3/2}}\lt0 ,$$
+with no restriction on $\omega$. $F'$ changes sign once inside the piece adjacent to $u=0$ (ends $+\infty$, or $\omega+\Lambda$ once the window starts at $-2\pi/\omega$, against $-\omega$), and on every later piece
+$$F(u)\le2+\sqrt{1-4a^2\pi^2/\omega^2}\lt2+\sqrt{1-a^2\pi^2/\omega^2}=F(-\pi/\omega)\le F(u^\ast),$$
+so the global maximum is that first piece's stationary point for all $\mu$. $\mu_\pi=2\pi(a-1)$ survives only as the piece count $K=\lceil\omega/(2a\pi)\rceil$. Checked by `check/multiseg_check.py`: $14$ values of $\mu$ in $[0,100]$ ($K=1$ up to $\mu=22.37$, $2$ for $25$ through $50$, $3$ at $75$, $4$ at $100$), exactly one interior zero of $F'$ per piece, $F''\lt0$ on a $200$-point interior sample of each piece, first-piece value above the later-piece bound with margin $0.028$, and agreement with a $400001$-point scan to $1.6\times10^{-10}$.
+
 ## 2026-12-28 — paper II
 
 **D1.** "The mean is $3.027123$ / $3.022090$" (two earlier values) — **biased low by $0.48$\% / $0.73$\%.** Cause: $s_0$ and $u$ were decoupled, so the radius was held fixed while the phase swept, and $R$ drifts $O(\pi/\omega\cdot R'/R)\approx0.15$ within one phase period. Replaced by $3.03469$ / $3.02698$.

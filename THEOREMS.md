@@ -8,7 +8,7 @@ This is not a third paper. It is papers I and II in table form: every claim, the
 
 | | Statement | Residual | Proved in |
 |---|---|---|---|
-| **T1** | $d^\ast=\max_{\vert  u\vert \le1/a}\left[\vert \Delta(u;s_0)\vert +\sqrt{1-a^2u^2}\right]$; the direction layer collapses by monotonicity, the reduced objective is strictly concave, so the unique stationary point is the global maximum | stationarity $0$; $d^\ast$ vs an independent root‑finder $-7.5\times10^{-14}$; Hessian min. eigenvalue $+2.66$ | I §2 |
+| **T1** | $d^\ast=\max_{\vert  u\vert \le1/a}\left[\vert \Delta(u;s_0)\vert +\sqrt{1-a^2u^2}\right]$; the direction layer collapses by monotonicity, the reduced objective is piecewise strictly concave (cusps of $\vert \sin\vert$ at $u=-2k\pi/\omega$), and the stationary point of the piece adjacent to $u=0$ is the global maximum, for every $\omega$ | stationarity $0$; $d^\ast$ vs an independent root‑finder $-7.5\times10^{-14}$; Hessian min. eigenvalue $+2.66$ | I §2 |
 | **T2** | $d^\ast(R_b)=R_b\ \delta^\ast\left(k'=a/(\omega R_b),\ 1/R_b^2\right)$ — the substitution in **both** arguments at once | $\le9\times10^{-16}$ across four radii | I §3 |
 | **T3** | with $K=\omega^2/a^2$, $z=\cos\psi$: $K(1-z^2)=2z-1$, $z=\frac{\sqrt{K^2+K+1}-1}{K}$, $R^{\ast\ast}=\frac{\omega\sqrt{1-z^2}}{a^2}+\frac{\arccos z}{\omega}$ | a valley's on‑measure $=R^{\ast\ast}$: $+1.7\times10^{-16}$ ($\mu{=}0$), $+2.5\times10^{-14}$ ($\mu{=}6$), $+9.6\times10^{-15}$ ($\mu{=}20$) | I §4 |
 | **T4** | $\Phi(\psi)=\frac{2\cos\psi-1}{\sin\psi}+\psi=\pi$ has a unique root $\psi^\ast=0.323641272$; the second partner first appears at $\mu_c=7.291687055$; $\psi^\ast>\psi_\rho=0.323494145$ gives $K^\ast<\pi^2-1$, $\delta=0.0087042$ | $T^{\ast\ast}(\omega_c)=1+10^{-15}$ | I §4 |
@@ -23,7 +23,7 @@ The rows above carry three different kinds of backing, and they are not intercha
 
 | | Backing | Corrections behind the printed value | Terminal state |
 |---|---|---|---|
-| **T1** | pencil — direction layer collapsed by monotonicity, and the reduced objective over $u$ at fixed $s_0$ is strictly concave, so the stationary point is the maximum; numerical — stationarity $0$, $-7.5\times10^{-14}$ against an independent root‑finder, Hessian min. eigenvalue $+2.66$ | none. C8 tested a *different* convexity — global strict concavity in $s_0$ — and rejected it; T1's concavity is over $u$ at fixed $s_0$, and is unaffected | closed |
+| **T1** | pencil — direction layer collapsed by monotonicity, and the reduced objective over $u$ at fixed $s_0$ is piecewise strictly concave, its global maximum in the piece adjacent to $u=0$; numerical — stationarity $0$, $-7.5\times10^{-14}$ against an independent root‑finder, Hessian min. eigenvalue $+2.66$ | none. C8 tested a *different* convexity — global strict concavity in $s_0$ — and rejected it; T1's concavity is over $u$ at fixed $s_0$, and is unaffected | closed |
 | **T2** | numerical only — a substitution identity, residual $\le9\times10^{-16}$ across four radii | C4: 1.9109 / 2.2553 / 2.7573 were direction‑pinned lower bounds, not thresholds | closed |
 | **T3** | numerical — $+1.7\times10^{-16}$ ($\mu{=}0$), $+2.5\times10^{-14}$ ($\mu{=}6$), $+9.6\times10^{-15}$ ($\mu{=}20$) | E1: the constant was written $K=R^{\ast\ast}\omega$, which made the two definitions close on each other; corrected to $K=\omega^2/a^2$ | closed |
 | **T4** | numerical — unique root, $T^{\ast\ast}(\omega_c)=1+10^{-15}$ | C3: $\mu_c=\pi(a-2)=8.0435$ was a false boundary; $7.291687055$ is the true one | closed |

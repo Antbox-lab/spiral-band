@@ -24,7 +24,7 @@ Every claim, the residual that comes with it, and the section that proves it —
 
 | | Statement | Residual | Proved in |
 |---|---|---|---|
-| **T1** | $d^\ast=\max_{\vert  u\vert \le1/a}\left[\vert \Delta(u;s_0)\vert +\sqrt{1-a^2u^2}\right]$; the direction layer collapses by monotonicity, the reduced objective is strictly concave, so the unique stationary point is the global maximum | stationarity $0$; $d^\ast$ vs an independent root‑finder $-7.5\times10^{-14}$; Hessian min. eigenvalue $+2.66$ | §2 |
+| **T1** | $d^\ast=\max_{\vert  u\vert \le1/a}\left[\vert \Delta(u;s_0)\vert +\sqrt{1-a^2u^2}\right]$; the direction layer collapses by monotonicity, the reduced objective is piecewise strictly concave (cusps of $\vert \sin\vert$ at $u=-2k\pi/\omega$), and the stationary point of the piece adjacent to $u=0$ is the global maximum, for every $\omega$ | stationarity $0$; $d^\ast$ vs an independent root‑finder $-7.5\times10^{-14}$; Hessian min. eigenvalue $+2.66$ | §2 |
 | **T2** | $d^\ast(R_b)=R_b\ \delta^\ast\left(k'=a/(\omega R_b),\ 1/R_b^2\right)$ — the substitution in **both** arguments at once | $\le9\times10^{-16}$ across four radii | §3 |
 | **T3** | with $K=\omega^2/a^2$, $z=\cos\psi$: $K(1-z^2)=2z-1$, $z=\frac{\sqrt{K^2+K+1}-1}{K}$, $R^{\ast\ast}=\frac{\omega\sqrt{1-z^2}}{a^2}+\frac{\arccos z}{\omega}$ | a valley's on‑measure $=R^{\ast\ast}$: $+1.7\times10^{-16}$ ($\mu{=}0$), $+2.5\times10^{-14}$ ($\mu{=}6$), $+9.6\times10^{-15}$ ($\mu{=}20$) | §4 |
 | **T4** | $\Phi(\psi)=\frac{2\cos\psi-1}{\sin\psi}+\psi=\pi$ has a unique root $\psi^\ast=0.323641272$; the second partner first appears at $\mu_c=7.291687055$; $\psi^\ast>\psi_\rho=0.323494145$ gives $K^\ast<\pi^2-1$, $\delta=0.0087042$ | $T^{\ast\ast}(\omega_c)=1+10^{-15}$ | §4 |
@@ -41,7 +41,7 @@ The rows above carry three different kinds of backing, and they are not intercha
 
 | | Backing | Corrections behind the printed value | Terminal state |
 |---|---|---|---|
-| **T1** | pencil — direction layer collapsed by monotonicity, and the reduced objective over $u$ at fixed $s_0$ is strictly concave, so the stationary point is the maximum; numerical — stationarity $0$, $-7.5\times10^{-14}$ against an independent root‑finder, Hessian min. eigenvalue $+2.66$ | none. C8 tested a *different* convexity — global strict concavity in $s_0$ — and rejected it; T1's concavity is over $u$ at fixed $s_0$, and is unaffected | closed |
+| **T1** | pencil — direction layer collapsed by monotonicity, and the reduced objective over $u$ at fixed $s_0$ is piecewise strictly concave, its global maximum in the piece adjacent to $u=0$; numerical — stationarity $0$, $-7.5\times10^{-14}$ against an independent root‑finder, Hessian min. eigenvalue $+2.66$ | none. C8 tested a *different* convexity — global strict concavity in $s_0$ — and rejected it; T1's concavity is over $u$ at fixed $s_0$, and is unaffected | closed |
 | **T2** | numerical only — a substitution identity, residual $\le9\times10^{-16}$ across four radii | C4: 1.9109 / 2.2553 / 2.7573 were direction‑pinned lower bounds, not thresholds | closed |
 | **T3** | numerical — $+1.7\times10^{-16}$ ($\mu{=}0$), $+2.5\times10^{-14}$ ($\mu{=}6$), $+9.6\times10^{-15}$ ($\mu{=}20$) | E1: the constant was written $K=R^{\ast\ast}\omega$, which made the two definitions close on each other; corrected to $K=\omega^2/a^2$ | closed |
 | **T4** | numerical — unique root, $T^{\ast\ast}(\omega_c)=1+10^{-15}$ | C3: $\mu_{\rm turn}=\pi(a-2)=8.0435$ was read as a count boundary and is not one; $7.291687055$ is the true onset | closed |
@@ -98,7 +98,11 @@ $H$ is strictly decreasing in $g$ for $1-W>0$: differentiating, $H'(g)=-1+g/\sqr
 
 Numbers: $d^\ast=1.649924750458$, $u^\ast=-0.167907183292$, $A^\ast=0.527495973514$, $x^\ast=-1.054991947029$. Total‑check residual against an independent root‑finder: $-7.5\times10^{-14}$ in $d^\ast$, $2.5\times10^{-9}$ in $u^\ast$.
 
-**Strict concavity.** The reduced objective $G$ satisfies $G''<0$ on the admissible window, so the unique stationary point is the global maximum. This matters twice: it makes the value *exact* rather than "the best of the candidates scanned", and it turns the partner bound from a count into a proof.
+**Piecewise strict concavity.** Write $F(u)=2\vert \sin(\omega u/2)\vert +\sqrt{1-a^2u^2}$. Between the cusps of $\vert \sin\vert$, at $u=-2k\pi/\omega$, one has $\vert \sin\vert ''=-\vert \sin\vert$ and so
+$$F''(u)=-\frac{\omega^2}{2}\left\vert \sin\frac{\omega u}{2}\right\vert -\frac{a^2}{(1-a^2u^2)^{3/2}}<0,$$
+with no restriction on $\omega$. $F'$ changes sign exactly once inside the piece adjacent to $u=0$ (at one end $+\infty$, or $\omega+\Lambda$ when the window starts at $-2\pi/\omega$; at the other $-\omega$), and every later piece is beaten by
+$$F(u)\le2+\sqrt{1-4a^2\pi^2/\omega^2}<2+\sqrt{1-a^2\pi^2/\omega^2}=F(-\pi/\omega)\le F(u^\ast),$$
+so that stationary point is the global maximum for every $\mu$. $\mu_\pi=2\pi(a-1)$ decides only how many pieces the window is cut into, $K=\lceil\omega/(2a\pi)\rceil$ (two pieces at $\mu=25$; four at $\mu=100$). This matters twice: it makes the value *exact* rather than "the best of the candidates scanned", and it turns the partner bound from a count into a proof.
 
 ## 3. Constant‑amplitude rescaling
 
