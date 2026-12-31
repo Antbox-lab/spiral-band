@@ -16,7 +16,7 @@ The whole chain — threshold, rescaling, second partner, tail equality, band me
 
 A band of parameter range $s_0\in[0.3,\,7.5]$, $\Delta s=7.2$, wound with frequency $\omega=2\pi+\mu$ on a surface of revolution whose radius profile is multiplicative,
 
-$$R(s)=\exp\!\left(0.3\sqrt{2\pi}\cdot 0.6\left[\Phi_{\!N}\!\left(\tfrac{s-4}{0.6}\right)-\Phi_{\!N}\!\left(\tfrac{-4}{0.6}\right)\right]\right),\qquad \Phi_{\!N}=\text{standard normal cdf},$$
+$$R(s)=\exp\!\left(0.3\sqrt{2\pi}\cdot 0.6\left[\Phi_{\!N}\!\left(\frac{s-4}{0.6}\right)-\Phi_{\!N}\!\left(\frac{-4}{0.6}\right)\right]\right),\qquad \Phi_{\!N}=\text{standard normal cdf},$$
 
 with $R(0.3)=1$, $R(4)=1.2531$, $R(7.5)=1.570184436914$. Parameters: $R_0=1$, $k=0.7258$, $a=4.560335895951$, $1/a=0.219282$. The admissibility window is $|u|\le 1/a$.
 

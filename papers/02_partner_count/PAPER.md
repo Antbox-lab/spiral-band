@@ -26,7 +26,7 @@ Same band as paper I: $s_0\in[0.3,7.5]$, $\Delta s=7.2$, $\omega=2\pi+\mu$, $a=4
 
 $$D_2(\pm1/a)-1=2\left(1-\cos\omega(2s_0\pm1/a)\right)\ge 0 .$$
 
-Both ends are therefore on the same side of the threshold $1$, so the number of sign changes of $D_2-1$ across $[-1/a,\,1/a]$ is even, and each admissible valley contributes two partners. $\square$
+Both ends are therefore on the same side of the threshold $1$, so the number of sign changes of $D_2-1$ across $[-1/a,\,1/a]$ is even, and each admissible valley contributes two partners. □
 
 The consequence is a negative result worth stating plainly: **there is no "three‑partner" case to explain, and no odd count to fit.** A count of 3 is a boundary artifact.
 

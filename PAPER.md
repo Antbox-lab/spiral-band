@@ -24,13 +24,13 @@ Every claim, the residual that comes with it, and the section that proves it —
 
 | | Statement | Residual | Proved in |
 |---|---|---|---|
-| **T1** | $d^*=\max_{\lvert u\rvert\le1/a}\left[\lvert\Delta(u;s_0)\rvert+\sqrt{1-a^2u^2}\right]$; the direction layer collapses by monotonicity, the reduced objective is strictly concave, so the unique stationary point is the global maximum | stationarity $0$; $d^*$ vs an independent root‑finder $-7.5\times10^{-14}$; Hessian min. eigenvalue $+2.66$ | §2 |
+| **T1** | $d^*=\max_{| u|\le1/a}\left[|\Delta(u;s_0)|+\sqrt{1-a^2u^2}\right]$; the direction layer collapses by monotonicity, the reduced objective is strictly concave, so the unique stationary point is the global maximum | stationarity $0$; $d^*$ vs an independent root‑finder $-7.5\times10^{-14}$; Hessian min. eigenvalue $+2.66$ | §2 |
 | **T2** | $d^*(R_b)=R_b\,\delta^*\left(k'=a/(\omega R_b),\,1/R_b^2\right)$ — the substitution in **both** arguments at once | $\le9\times10^{-16}$ across four radii | §3 |
 | **T3** | with $K=\omega^2/a^2$, $z=\cos\psi$: $K(1-z^2)=2z-1$, $z=\frac{\sqrt{K^2+K+1}-1}{K}$, $R^{**}=\frac{\omega\sqrt{1-z^2}}{a^2}+\frac{\arccos z}{\omega}$ | a valley's on‑measure $=R^{**}$: $+1.7\times10^{-16}$ ($\mu{=}0$), $+2.5\times10^{-14}$ ($\mu{=}6$), $+9.6\times10^{-15}$ ($\mu{=}20$) | §4 |
 | **T4** | $\Phi(\psi)=\frac{2\cos\psi-1}{\sin\psi}+\psi=\pi$ has a unique root $\psi^*=0.323641272$; the second partner first appears at $\mu_c=7.291687055$; $\psi^*>\psi_\rho=0.323494145$ gives $K^*<\pi^2-1$, $\delta=0.0087042$ | $T^{**}(\omega_c)=1+10^{-15}$ | §4 |
 | **T5** | for $R\equiv1$ on a **long** band, $\bar\rho_2=2+2R^{**}\omega/\pi$ | $[-5,5]$/$[-15,15]$/$[-40,40]$ agree to $\le3.4\times10^{-14}$ at $\mu{=}0$; at $\mu{=}6$ the residuals $-2.3\times10^{-3}/-5.1\times10^{-4}/+2.1\times10^{-4}$ decay with length and do not vanish | §5 |
 | **T6** | when the radius stops changing ($R_0=R_\varepsilon$), $D_2$ is term‑by‑term identical, so $d^*_{\rm tail}=2.264548570$ is an identity, not an approximation | $7.6\times10^{-9}$, the root‑finder's own tolerance | §6 |
-| **T7** | $\displaystyle\langle\#\rangle=\sum_k\frac{\left\lvert\{s_0:\ m_k(s_0)<0\}\right\rvert}{\Delta s}$, $m_k(s_0)=\min_{\lvert u\rvert\le1/a}D_2(u)-1$ — boundary roots, no grid, no sampling, no argmax | nine‑entry table (§9); vs a grid method $\le4.4\times10^{-4}$; vs Monte‑Carlo $\le0.33$ SE; vs T5 $10^{-15}$ at $\mu{=}0$ | §9 |
+| **T7** | $\displaystyle\langle\#\rangle=\sum_k\frac{\left|\{s_0:\ m_k(s_0)<0\}\right|}{\Delta s}$, $m_k(s_0)=\min_{| u|\le1/a}D_2(u)-1$ — boundary roots, no grid, no sampling, no argmax | nine‑entry table (§9); vs a grid method $\le4.4\times10^{-4}$; vs Monte‑Carlo $\le0.33$ SE; vs T5 $10^{-15}$ at $\mu{=}0$ | §9 |
 | **T8** | $\delta_W(\varepsilon)=\varepsilon+\frac1\omega\arccos\frac{R_0^2+R_\varepsilon^2+a^2\varepsilon^2-1}{2R_0R_\varepsilon}$, and $\delta_W(0)=1/6$ | matches the located root to $10^{-9}$; window‑aware criterion $0/300$ | §10 |
 
 Two lemmas sit off this table by construction: **evenness** (§7, pencil) and **two‑valuedness on the working range** (§8, $0/361$ violations), with the one‑sided ceiling **L2** (§8) and the analytic bracket **L1** (§11).
@@ -60,7 +60,7 @@ Two different ledgers are needed, and they should not be read into each other. �
 
 | Gap | What was missing | Terminal state | Where it ended |
 |---|---|---|---|
-| **①** | a closed form for $d^*(s_0)$ at a general radius profile $R$ | **closed as an exact piecewise evaluation** — no closed form exists and none is claimed; the value is computed exactly: the window $|u|\le1/a$ ($0.4386$) is shorter than one valley spacing ($\pi/\omega=0.5$), so at most two segments per point, one stationary point per segment, each solved by a one‑dimensional root find to $10^{-15}$, and $1.5\times10^{-9}$ against a dense scan over 201 points. The analytic bracket $D_0\le d^*\le D_2$ is kept as a check ($1.738\times10^{-3}$, $0.0896\%$, upper end within $5.7\times10^{-7}$) | L1 (§11). The route to a theorem — global strict concavity of the reduced objective in $s_0$ — was tested and rejected (C8): $\lvert\Delta\rvert''$ diverges at the chord‑vanishing points $s_0=k\pi/\omega$. Those cusps are pinned to segment endpoints, which is what makes the piecewise route exact; a positive‑curvature sliver next to the cusp ($0.3\%$ of sampled points) means this is certified numerically, not proved (C9) |
+| **①** | a closed form for $d^*(s_0)$ at a general radius profile $R$ | **closed as an exact piecewise evaluation** — no closed form exists and none is claimed; the value is computed exactly: the window $|u|\le1/a$ ($0.4386$) is shorter than one valley spacing ($\pi/\omega=0.5$), so at most two segments per point, one stationary point per segment, each solved by a one‑dimensional root find to $10^{-15}$, and $1.5\times10^{-9}$ against a dense scan over 201 points. The analytic bracket $D_0\le d^*\le D_2$ is kept as a check ($1.738\times10^{-3}$, $0.0896\%$, upper end within $5.7\times10^{-7}$) | L1 (§11). The route to a theorem — global strict concavity of the reduced objective in $s_0$ — was tested and rejected (C8): $|\Delta|''$ diverges at the chord‑vanishing points $s_0=k\pi/\omega$. Those cusps are pinned to segment endpoints, which is what makes the piecewise route exact; a positive‑curvature sliver next to the cusp ($0.3\%$ of sampled points) means this is certified numerically, not proved (C9) |
 | **②** | a band whose ends cut through valleys | **closed** | T8 (§10): $\delta_W(\varepsilon)$ closed form, $\delta_W(0)=1/6$, matched to the located root to $10^{-9}$. The two columns of §9 are the two windows, and their difference at $\mu=0$ is the endpoint deficit of D4 |
 | **③** | where the second partner first appears, as a criterion | **closed as a bookkeeping rule, not as one number** | The three criticals are now kept apart — $\mu_c=7.291687055$ (a full valley just admissible), the measure criterion, and the mean crossing $4$ at $7.65156$. Per‑point onset oscillates with phase and is not used as a criterion |
 | **④** | the value $2.945$ once quoted for $\bar\rho_2$ on one segment | **closed as a sampling fluctuation** | D5: a $400$‑point sample $2.1$ SE below the value on that range, $3.0523\pm0.0091$ |
@@ -74,7 +74,7 @@ So the chain no longer carries an open gap of this kind. ① is closed as an eva
 
 One band, shared by every section below. Parameter range $s_0\in[0.3,\,7.5]$, $\Delta s=7.2$, wound with frequency $\omega=2\pi+\mu$ on a surface of revolution whose radius profile is multiplicative,
 
-$$R(s)=\exp\!\left(0.3\sqrt{2\pi}\cdot 0.6\left[\Phi_{\!N}\!\left(\tfrac{s-4}{0.6}\right)-\Phi_{\!N}\!\left(\tfrac{-4}{0.6}\right)\right]\right),\qquad \Phi_{\!N}=\text{standard normal cdf},$$
+$$R(s)=\exp\!\left(0.3\sqrt{2\pi}\cdot 0.6\left[\Phi_{\!N}\!\left(\frac{s-4}{0.6}\right)-\Phi_{\!N}\!\left(\frac{-4}{0.6}\right)\right]\right),\qquad \Phi_{\!N}=\text{standard normal cdf},$$
 
 with $R(0.3)=1$, $R(4)=1.2531$, $R(7.5)=1.570184436914$. Parameters: $R_0=1$, $k=0.7258$, $a=4.560335895951$, $1/a=0.219282$. The admissibility window is $|u|\le 1/a$.
 
@@ -154,7 +154,7 @@ Long means long, and the convergence is only asymptotic in $\mu$: at $\mu=0$ the
 
 $$D_2(\pm1/a)-1=2\left(1-\cos\omega(2s_0\pm1/a)\right)\ge 0 .$$
 
-Both ends are therefore on the same side of the threshold $1$, so the number of sign changes of $D_2-1$ across $[-1/a,\,1/a]$ is even, and each admissible valley contributes two partners. $\square$
+Both ends are therefore on the same side of the threshold $1$, so the number of sign changes of $D_2-1$ across $[-1/a,\,1/a]$ is even, and each admissible valley contributes two partners. □
 
 The consequence is a negative result worth stating plainly: **there is no "three‑partner" case to explain, and no odd count to fit.** A count of 3 is a boundary artifact.
 
