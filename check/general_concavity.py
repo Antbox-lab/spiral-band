@@ -80,3 +80,34 @@ print('\ncheck: zero inside window iff mu > mu_pi = %.6f' % MU_PI)
 for mu in [22.0, 22.370, 22.5]:
     w = 2*np.pi + mu
     print('  mu=%.3f  K=%d  2pi/w=%.6f  1/a=%.6f  inwindow=%s' % (mu, int(np.ceil(w/(2*a*np.pi))), 2*np.pi/w, W, (2*np.pi/w) <= W))
+
+# ---- (4) smoothness: where the cusp of the R=1 case goes ----
+print('\n[4] |Delta| at the |sin| zeros equals |R1-R0|; |Delta|=0 only where sin and R1-R0 vanish together')
+worst4 = 0.0
+for mu in [0, 7.5, 25, 50]:
+    w = 2*np.pi + mu
+    for k in range(-6, 7):
+        u = 2*np.pi*k/w
+        if abs(u) > W: continue
+        for s0 in np.linspace(0.3, 7.5, 37):
+            R0 = R(s0); R1 = R(s0+u)
+            worst4 = max(worst4, abs(chord(u, s0, w) - abs(R1-R0)))
+print('  max | |Delta| - |R1-R0| | over zeros inside the window : %.3e' % worst4)
+locs = []
+for s0 in np.linspace(0.3, 7.5, 145):
+    us = np.linspace(-W, W, 8001)
+    d = chord(us, s0, 2*np.pi)
+    idx = np.where(d < 1e-9)[0]
+    if idx.size:
+        locs.append((round(s0, 4), [round(float(us[i]), 5) for i in idx]))
+print('  u with |Delta| < 1e-9 (mu=0, 145 s0): first five =', locs[:5])
+print('  ... 8-2s0 at s0=4.00 / 4.05 / 3.95 :', round(8-2*4.00, 5), round(8-2*4.05, 5), round(8-2*3.95, 5))
+
+# ---- (5) min |sin(wu/2)| on the window, as mu grows ----
+print('\n[5] min |sin(wu/2)| over the window (attained at the window end)')
+print('%8s %10s %10s' % ('mu', 'w/(2a)', 'min|sin|'))
+for mu in [0, 2, 4, 6, 7.5, 8.0435, 10, 15, 20, 22.370250]:
+    w = 2*np.pi + mu
+    x = w/(2*a)
+    v = np.sin(x) if x <= np.pi/2 else np.sin(x)
+    print('%8.4f %10.4f %10.4f' % (mu, x, abs(v)))
