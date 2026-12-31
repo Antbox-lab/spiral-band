@@ -16,7 +16,7 @@ The whole chain — threshold, rescaling, second partner, tail equality, band me
 
 A band of parameter range $s_0\in[0.3,\,7.5]$, $\Delta s=7.2$, wound with frequency $\omega=2\pi+\mu$ on a surface of revolution whose radius profile is multiplicative,
 
-$$R(s)=\exp\!\Big(0.3\sqrt{2\pi}\cdot 0.6\big[\Phi_{\!N}\!\big(\tfrac{s-4}{0.6}\big)-\Phi_{\!N}\!\big(\tfrac{-4}{0.6}\big)\big]\Big),\qquad \Phi_{\!N}=\text{standard normal cdf},$$
+$$R(s)=\exp\!\left(0.3\sqrt{2\pi}\cdot 0.6\left[\Phi_{\!N}\!\left(\tfrac{s-4}{0.6}\right)-\Phi_{\!N}\!\left(\tfrac{-4}{0.6}\right)\right]\right),\qquad \Phi_{\!N}=\text{standard normal cdf},$$
 
 with $R(0.3)=1$, $R(4)=1.2531$, $R(7.5)=1.570184436914$. Parameters: $R_0=1$, $k=0.7258$, $a=4.560335895951$, $1/a=0.219282$. The admissibility window is $|u|\le 1/a$.
 
@@ -30,11 +30,11 @@ A partner exists iff $\min_{|u|\le1/a}D_2(u)<1$. $D_2$ is even in the band index
 
 Write $W$ for the part of $D_2$ that does not depend on the free direction and $g$ for the part that does, so that the minimisation over the direction is
 
-$$d^*=\max_{|u|\le 1/a}\Big[-g+\sqrt{g^2+1-W}\Big]=:\max_{|u|\le1/a}H(g(u)).$$
+$$d^*=\max_{|u|\le 1/a}\left[-g+\sqrt{g^2+1-W}\right]=:\max_{|u|\le1/a}H(g(u)).$$
 
 $H$ is strictly decreasing in $g$ for $1-W>0$: differentiating, $H'(g)=-1+g/\sqrt{g^2+1-W}<0$. Hence "optimise over the free direction and over $u$" is **not** a two‑dimensional search; the direction layer is removed, and $g$ is driven to its extreme.
 
-> **T1.** $d^*=\max_{|u|\le1/a}\big[|\Delta(u;s_0)|+\sqrt{1-a^2u^2}\big]$ as a closed form; the maximiser is a root of three coupled stationarity equations; the residual of those equations is $0$ to machine precision, and the Hessian of the reduced problem has minimum eigenvalue $+2.66$ at the maximiser.
+> **T1.** $d^*=\max_{|u|\le1/a}\left[|\Delta(u;s_0)|+\sqrt{1-a^2u^2}\right]$ as a closed form; the maximiser is a root of three coupled stationarity equations; the residual of those equations is $0$ to machine precision, and the Hessian of the reduced problem has minimum eigenvalue $+2.66$ at the maximiser.
 
 Numbers: $d^*=1.649924750458$, $u^*=-0.167907183292$, $A^*=0.527495973514$, $x^*=-1.054991947029$. Total‑check residual against an independent root‑finder: $-7.5\times10^{-14}$ in $d^*$, $2.5\times10^{-9}$ in $u^*$.
 
@@ -43,7 +43,7 @@ Numbers: $d^*=1.649924750458$, $u^*=-0.167907183292$, $A^*=0.527495973514$, $x^*
 ## 3. Constant‑amplitude rescaling
 
 > **T2.** For a constant‑amplitude band of radius $R_b$, the threshold is the same function at rescaled arguments:
-> $$d^*(R_b)=R_b\,\delta^*\!\big(k'=a/(\omega R_b),\;1/R_b^2\big).$$
+> $$d^*(R_b)=R_b\,\delta^*\!\left(k'=a/(\omega R_b),\;1/R_b^2\right).$$
 > The substitution must be made in **both** places at once; a one‑place substitution does not hold.
 
 | $R_b$ | $d^*$ | residual vs. root‑finder |

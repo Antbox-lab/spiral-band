@@ -8,13 +8,13 @@ This is not a third paper. It is papers I and II in table form: every claim, the
 
 | | Statement | Residual | Proved in |
 |---|---|---|---|
-| **T1** | $d^*=\max_{\lvert u\rvert\le1/a}\big[\lvert\Delta(u;s_0)\rvert+\sqrt{1-a^2u^2}\big]$; the direction layer collapses by monotonicity, the reduced objective is strictly concave, so the unique stationary point is the global maximum | stationarity $0$; $d^*$ vs an independent root‑finder $-7.5\times10^{-14}$; Hessian min. eigenvalue $+2.66$ | I §2 |
-| **T2** | $d^*(R_b)=R_b\,\delta^*\big(k'=a/(\omega R_b),\,1/R_b^2\big)$ — the substitution in **both** arguments at once | $\le9\times10^{-16}$ across four radii | I §3 |
+| **T1** | $d^*=\max_{\lvert u\rvert\le1/a}\left[\lvert\Delta(u;s_0)\rvert+\sqrt{1-a^2u^2}\right]$; the direction layer collapses by monotonicity, the reduced objective is strictly concave, so the unique stationary point is the global maximum | stationarity $0$; $d^*$ vs an independent root‑finder $-7.5\times10^{-14}$; Hessian min. eigenvalue $+2.66$ | I §2 |
+| **T2** | $d^*(R_b)=R_b\,\delta^*\left(k'=a/(\omega R_b),\,1/R_b^2\right)$ — the substitution in **both** arguments at once | $\le9\times10^{-16}$ across four radii | I §3 |
 | **T3** | with $K=\omega^2/a^2$, $z=\cos\psi$: $K(1-z^2)=2z-1$, $z=\frac{\sqrt{K^2+K+1}-1}{K}$, $R^{**}=\frac{\omega\sqrt{1-z^2}}{a^2}+\frac{\arccos z}{\omega}$ | a valley's on‑measure $=R^{**}$: $+1.7\times10^{-16}$ ($\mu{=}0$), $+2.5\times10^{-14}$ ($\mu{=}6$), $+9.6\times10^{-15}$ ($\mu{=}20$) | I §4 |
 | **T4** | $\Phi(\psi)=\frac{2\cos\psi-1}{\sin\psi}+\psi=\pi$ has a unique root $\psi^*=0.323641272$; the second partner first appears at $\mu_c=7.291687055$; $\psi^*>\psi_\rho=0.323494145$ gives $K^*<\pi^2-1$, $\delta=0.0087042$ | $T^{**}(\omega_c)=1+10^{-15}$ | I §4 |
 | **T5** | for $R\equiv1$ on a **long** band, $\bar\rho_2=2+2R^{**}\omega/\pi$ | $[-5,5]$/$[-15,15]$/$[-40,40]$ agree to $\le3.4\times10^{-14}$ at $\mu{=}0$; at $\mu{=}6$ the residuals $-2.3\times10^{-3}/-5.1\times10^{-4}/+2.1\times10^{-4}$ decay with length and do not vanish | I §5 |
 | **T6** | when the radius stops changing ($R_0=R_\varepsilon$), $D_2$ is term‑by‑term identical, so $d^*_{\rm tail}=2.264548570$ is an identity, not an approximation | $7.6\times10^{-9}$, the root‑finder's own tolerance | I §6 |
-| **T7** | $\displaystyle\langle\#\rangle=\sum_k\frac{\big\lvert\{s_0:\ m_k(s_0)<0\}\big\rvert}{\Delta s}$, $m_k(s_0)=\min_{\lvert u\rvert\le1/a}D_2(u)-1$ — boundary roots, no grid, no sampling, no argmax | nine‑entry table; vs a grid method $\le4.4\times10^{-4}$; vs Monte‑Carlo $\le0.33$ SE; vs T5 $10^{-15}$ at $\mu{=}0$ | II §4 |
+| **T7** | $\displaystyle\langle\#\rangle=\sum_k\frac{\left\lvert\{s_0:\ m_k(s_0)<0\}\right\rvert}{\Delta s}$, $m_k(s_0)=\min_{\lvert u\rvert\le1/a}D_2(u)-1$ — boundary roots, no grid, no sampling, no argmax | nine‑entry table; vs a grid method $\le4.4\times10^{-4}$; vs Monte‑Carlo $\le0.33$ SE; vs T5 $10^{-15}$ at $\mu{=}0$ | II §4 |
 | **T8** | $\delta_W(\varepsilon)=\varepsilon+\frac1\omega\arccos\frac{R_0^2+R_\varepsilon^2+a^2\varepsilon^2-1}{2R_0R_\varepsilon}$, and $\delta_W(0)=1/6$ | matches the located root to $10^{-9}$; window‑aware criterion $0/300$ | II §6 |
 
 ### 1.1 Proved, checked, or corrected — and at what strength

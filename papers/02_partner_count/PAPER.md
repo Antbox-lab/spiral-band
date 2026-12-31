@@ -10,7 +10,7 @@ ANTBOX LAB 知 & 珩 丨 2026-12-28
 
 For the band of paper I, the number of unit‑distance partners of a point is
 
-$$\rho_2=2+2\cdot\mathbf{1}\Big\{\min_{|u|\le1/a}D_2(u)<1\Big\},$$
+$$\rho_2=2+2\cdot\mathbf{1}\left\{\min_{|u|\le1/a}D_2(u)<1\right\},$$
 
 so it is **even**, by an endpoint argument, and on the working range it takes exactly the two values $\{2,4\}$. The mean over a band is obtained by locating, for each valley index $k$, the roots of $m_k(s_0)=0$ — no grid, no sampling, no argmax — and is reported as a nine‑entry table with $10^{-6}$‑level agreement against a grid method and $\le0.33$ standard errors against a Monte‑Carlo baseline.
 
@@ -24,7 +24,7 @@ Same band as paper I: $s_0\in[0.3,7.5]$, $\Delta s=7.2$, $\omega=2\pi+\mu$, $a=4
 
 *Proof.* At the two ends of the window, $u=\pm1/a$, the cross‑band term vanishes with the window, and
 
-$$D_2(\pm1/a)-1=2\big(1-\cos\omega(2s_0\pm1/a)\big)\ge 0 .$$
+$$D_2(\pm1/a)-1=2\left(1-\cos\omega(2s_0\pm1/a)\right)\ge 0 .$$
 
 Both ends are therefore on the same side of the threshold $1$, so the number of sign changes of $D_2-1$ across $[-1/a,\,1/a]$ is even, and each admissible valley contributes two partners. $\square$
 
@@ -42,7 +42,7 @@ Six of seven tested cases obey L2 exactly; the seventh is forced early by an edg
 
 ## 4. The mean, by boundary roots
 
-> **T7.** $\displaystyle\langle\#\rangle=\sum_k\frac{\big|\{s_0:\ m_k(s_0)<0\}\big|}{\Delta s},\qquad m_k(s_0)=\min_{|u|\le1/a}D_2(u)-1,$
+> **T7.** $\displaystyle\langle\#\rangle=\sum_k\frac{\left|\{s_0:\ m_k(s_0)<0\}\right|}{\Delta s},\qquad m_k(s_0)=\min_{|u|\le1/a}D_2(u)-1,$
 > where $m_k(s_0)=0$ is solved by bracketed root‑finding, and the measure of each sign interval is summed with its **direction** (entering vs leaving), not by counting grid midpoints.
 
 Per‑valley admissibility is monotone in $s_0$ except at phase boundaries, so each root list is a finite, sorted set; the total cost is $7.8$ s for the nine‑entry table on one core. Self‑checks:
