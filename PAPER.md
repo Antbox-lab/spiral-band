@@ -224,7 +224,7 @@ The general case still has no closed form. The route that would have given a the
 
 ## 13. What is not claimed
 
-- $\mu>20$ unmeasured; the $\omega\to\infty$ asymptote $2+2\omega/(\pi a)$ is magnitude only, not proved.
+- $\mu>20$ unmeasured; the $\omega\to\infty$ expansion of $\nu$ is derived in §8: $\nu=\frac{\omega}{\pi a}\left(1+\frac{k'^2}{2}-\frac{k'^4}{12}+O(k'^6)\right)$, $k'=a/\omega$.
 - General radius profile: an exact piecewise evaluation (two segments at most, one root find each), but no closed form.
 - No general end‑effect formula beyond T8 (a band whose two ends both cut valleys is not covered).
 - $\rho_2$ does not pass through $d^\ast$: the criterion is $\min D_2<1$, not $d^\ast<1$. L1 therefore carries no part of the count results, and the count's open edge clause is L2's, not L1's.

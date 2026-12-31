@@ -26,6 +26,12 @@ Two conventions: entries are dated and numbered (`C` for paper I, `D` for paper 
 
 **C10.** Naming — the written name is `spiral-band` throughout. The Chinese in‑work name "卍螺旋" stays in book 15 (and in `发布说明.md`, which is the Chinese page); neither paper and neither English front page carries the mark, and `README.md` gains one provenance line saying what it names (a fourfold orthogonal double‑arm structure, nothing else). The release note's title loses its bracket. No file name, directory, or archive name changed, and `C-卍-1` stays the identifier it is in the book.
 
+## 2026-12-31 — paper I
+
+**C11.** "$R^{\ast\ast}a=1+\frac{k'^2}{2}-\frac{5}{64}k'^4+O(k'^6)$" — **quartic coefficient wrong, and the wrong value came from fitting.** The coefficient is $\frac{1}{12}$, and it follows from the closed form: with $u=k'^2$ and $z=-u+\sqrt{1+u+u^2}$, one gets $\sqrt{1-z^2}/k'=1-\frac{u}{2}+\frac{u^2}{4}-\dots$ and $\arccos z/k'=1-\frac{u}{3}+\frac{3u^2}{40}-\dots$, whose sum carries $-\frac{1}{12}$ at $u^2$ and $+\frac{1}{80}$ at $u^3$. The value $\frac{5}{64}$ is the *effective* coefficient on the working range, where it drifts from $-0.0812$ at $k'=0.34$ to $-0.0759$ at $k'=0.73$; that drift is why four-point comparison could not separate them — at $k'=0.043$ the residual of $-\frac{1}{12}$ is $7.8\times10^{-9}$ and of $-\frac{5}{64}$ it is $1.8\times10^{-6}$.
+
+**C12.** "Concavity of T1 survives past $\mu_\pi$" — **false.** $\max_{|u|\le1/a}G''$ crosses zero at $\mu=29.4725$ ($u=-0.19347$); at $\mu=30$ it is $+37.59$ at $u=-0.19371$, and at $\mu=100$, $+5620.9$ at $u=-0.08866$. So $\mu_\pi=22.370$ is sufficient, not necessary: $\mu_\pi\le\mu\le29.4725$ stays concave with no pen proof, and for $\mu\gt\pi(3a-2)=36.70$ the failure is a one-line derivation — at $u=-3\pi/\omega$ one has $\sin=1$ and $G''\ge\frac{\omega^2}{2}-\frac{a^2}{(1-9\pi^2a^2/\omega^2)^{3/2}}\gt0$.
+
 ## 2026-12-28 — paper II
 
 **D1.** "The mean is $3.027123$ / $3.022090$" (two earlier values) — **biased low by $0.48$\% / $0.73$\%.** Cause: $s_0$ and $u$ were decoupled, so the radius was held fixed while the phase swept, and $R$ drifts $O(\pi/\omega\cdot R'/R)\approx0.15$ within one phase period. Replaced by $3.03469$ / $3.02698$.
