@@ -17,6 +17,17 @@ Two papers on one band, released together. One computes the threshold — how fa
 
 Both papers carry their claims as equations or inequalities, and the numbers appear only as residuals; the corrections that produced those numbers are logged in `CHANGELOG.md`, with their dates.
 
+## Current version
+
+The consolidated paper **《弦翻成环：回转面上的螺旋带与两个读数》** ([`论文_中文.md`](%E8%AE%BA%E6%96%87_%E4%B8%AD%E6%96%87.md), 2026-12-31) supersedes both papers below in substance: 23 sections, two figures, a four-tier evidence table (Appendix C), and an index mapping every number back to the English numbering T1–T8 (Appendix D). Papers I and II stay as the first-release versions; where they differ, the consolidated text is the one to cite.
+
+| File | What it is |
+|---|---|
+| [`论文_中文.md`](%E8%AE%BA%E6%96%87_%E4%B8%AD%E6%96%87.md) | the consolidated paper, Chinese, current |
+| `figs/` | the two figures it uses (ρ₂ point clouds; geometry to discrete) |
+| `check/` | the general-profile verification (`genR_bound.py`, 361 points × 9 levels) |
+| `合并说明_2026-12-31.md` | how the two papers map onto one, and what was renamed |
+
 ## Layout
 
 ```
