@@ -4,6 +4,8 @@
 
 ANTBOX LAB 知 & 珩 丨 2026-12-28
 
+**中文定稿：《弦翻成环：回转面上的螺旋带与两个读数》** — [`论文_中文.md`](%E8%AE%BA%E6%96%87_%E4%B8%AD%E6%96%87.md)（23 节，三图，附录 C 为四档证据表，附录 D 把每个数映回下面的 T1–T8）。
+
 *This band is the "卍 spiral" family of the Vortex engine (book 15, DEF-001). The mark names a fourfold orthogonal double‑arm structure and nothing else; it is a mathematical object on a band, not a physical or political referent.*
 
 Two papers on one band, released together. One computes the threshold — how far a point may reach along the band and still find a partner — as a closed form with no free parameter. The other counts the partners, shows the count is even by argument and two‑valued on the working range, and tabulates its mean by boundary roots instead of sampling.
@@ -24,7 +26,7 @@ The consolidated paper **《弦翻成环：回转面上的螺旋带与两个读�
 | File | What it is |
 |---|---|
 | [`论文_中文.md`](%E8%AE%BA%E6%96%87_%E4%B8%AD%E6%96%87.md) | the consolidated paper, Chinese, current |
-| `figs/` | the two figures it uses (ρ₂ point clouds; geometry to discrete) |
+| `figs/` | three figures: the ρ₂ point clouds, geometry to discrete, and the end-piece |
 | `check/` | the general-profile verification (`genR_bound.py`, 361 points × 9 levels) |
 | `合并说明_2026-12-31.md` | how the two papers map onto one, and what was renamed |
 
