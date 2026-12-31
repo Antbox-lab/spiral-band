@@ -28,7 +28,6 @@ The consolidated paper **《弦翻成环：回转面上的螺旋带与两个读�
 | [`论文_中文.md`](%E8%AE%BA%E6%96%87_%E4%B8%AD%E6%96%87.md) | the consolidated paper, Chinese, current |
 | `figs/` | three figures: the ρ₂ point clouds, geometry to discrete, and the end-piece |
 | `check/` | the general-profile verification (`genR_bound.py`, 361 points × 9 levels) |
-| `合并说明_2026-12-31.md` | how the two papers map onto one, and what was renamed |
 
 ## Layout
 
