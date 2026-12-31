@@ -27,7 +27,7 @@ The consolidated paper **《弦翻成环：回转面上的螺旋带与两个读�
 |---|---|
 | [`论文_中文.md`](%E8%AE%BA%E6%96%87_%E4%B8%AD%E6%96%87.md) | the consolidated paper, Chinese, current |
 | `figs/` | three figures: the ρ₂ point clouds, geometry to discrete, and the end-piece |
-| `check/` | the general-profile verification (`genR_bound.py`, 361 points × 9 levels); `multiseg_check.py` for the segmented concavity of T1 (`K` pieces, one stationary point each, global maximum in the first); `render_check.py` is the pre-push gate — every formula compiled by the page renderer, plus the Markdown hazards that break it |
+| `check/` | the general-profile verification (`genR_bound.py`, 361 points × 9 levels); `multiseg_check.py` for the segmented concavity of T1 (`K` pieces, one stationary point each, global maximum in the first); `general_concavity.py` for the general profile — the chord's closed form, its zeros independent of the band point, and the sign of the reduced objective's second derivative on and past the crossing‑free band; `render_check.py` is the pre-push gate — every formula compiled by the page renderer, plus the Markdown hazards that break it |
 
 ## Layout
 
@@ -40,6 +40,7 @@ code/check_partner_mean.py            the nine-entry table of paper II, printed
 code/output/                          both outputs, as measured
 check/render_check.py                  run before a push: 0 problems, or nothing goes out
 check/multiseg_check.py                14 values of mu: piecewise concavity + first-piece maximum, 0 failures
+check/general_concavity.py             chord closed form; sign of F'' for mu below and above mu_pi
 CHANGELOG.md                          corrections behind the numbers, dated
 licenses/MIT.txt                      code licence (text is under CC BY 4.0)
 CITATION.cff
