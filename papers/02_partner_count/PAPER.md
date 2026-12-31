@@ -47,7 +47,7 @@ Six of seven tested cases obey L2 exactly; the seventh is forced early by an edg
 
 Per‑valley admissibility is monotone in $s_0$ except at phase boundaries, so each root list is a finite, sorted set; the total cost is $7.8$ s for the nine‑entry table on one core. Self‑checks:
 
-- $R\equiv1$ on $[-5,5]$, $[-15,15]$, $[-40,40]$: agrees with $\bar\rho_2=2+2R^{**}\omega/\pi$ to $1.0\times10^{-15}$ **at $\mu=0$** — three band lengths, not one. At $\mu=6$ the same three lengths differ by $-2.3\times10^{-3}$, $-5.1\times10^{-4}$, $+2.1\times10^{-4}$ in $\langle N\rangle$: the agreement is an alignment coincidence at $\mu=0$, and elsewhere it only improves with length.
+- $R\equiv1$ on $[-5,5]$, $[-15,15]$, $[-40,40]$: agrees with $\bar\rho_2=2+2R^{\ast\ast}\omega/\pi$ to $1.0\times10^{-15}$ **at $\mu=0$** — three band lengths, not one. At $\mu=6$ the same three lengths differ by $-2.3\times10^{-3}$, $-5.1\times10^{-4}$, $+2.1\times10^{-4}$ in $\langle N\rangle$: the agreement is an alignment coincidence at $\mu=0$, and elsewhere it only improves with length.
 - On the working band $[0.3,7.5]$ it is high by $+0.7$\% at $\mu=0$, and the excess is fully accounted for by the two half‑valleys ($k=1$ keeps $0.272419$, $k=15$ keeps $0.093094$), which is why paper I, T5 states the mean as a long-band average.
 - Against the grid method: $\le4.4\times10^{-4}$; against the Monte‑Carlo baseline (2000 points): $\le0.33$ SE.
 
@@ -67,7 +67,7 @@ Finite band $[0.3,7.5]$ / symmetric window:
 | 15 | 4.9795486 | 5.0215382 |
 | 20 | 5.6616086 | 5.7068926 |
 
-Reading it: the mean crosses $4$ at $\mu^*=7.65156$, i.e. **after** the second partner first appears at $\mu_c=7.291686$. Those two numbers are different questions and must not be interchanged — at $\mu_c$ a full valley is *just* admissible ($T^{**}=1+10^{-15}$) but the *average* count is only $0.9775$ per valley, so $\bar\rho_2=3.9550<4$.
+Reading it: the mean crosses $4$ at $\mu^\ast=7.65156$, i.e. **after** the second partner first appears at $\mu_c=7.291686$. Those two numbers are different questions and must not be interchanged — at $\mu_c$ a full valley is *just* admissible ($T^{\ast\ast}=1+10^{-15}$) but the *average* count is only $0.9775$ per valley, so $\bar\rho_2=3.9550<4$.
 
 The onset $\mu_c=7.291687055$, the measure‑onset criterion, and the mean crossing $7.65156$ are three different objects: onset of a full valley, onset by measure, and mean over the band.
 
@@ -83,7 +83,7 @@ That value matches the numerically located root to $10^{-9}$, and the window‑a
 
 - $\mu>20$ unmeasured; the $\omega\to\infty$ asymptote $2+2\omega/(\pi a)$ is magnitude only.
 - No general end‑effect formula beyond T8.
-- **The partner count does not depend on the threshold $d^*(s_0)$** — the criterion is $\min D_2<1$, not $d^*<1$ — so the bracket of paper I, L1 carries no part of this paper's results.
+- **The partner count does not depend on the threshold $d^\ast(s_0)$** — the criterion is $\min D_2<1$, not $d^\ast<1$ — so the bracket of paper I, L1 carries no part of this paper's results.
 
 ## 8. Reproduce
 

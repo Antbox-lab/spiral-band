@@ -8,7 +8,7 @@ Two conventions: entries are dated and numbered (`C` for paper I, `D` for paper 
 
 **C1.** "The second channel is running into the second valley" — **void.** At $u=\pm\pi/\omega$ one has $W=9.20$, so $|g|\ge2.86$ would be required, and it is not reachable. There is no second channel to run into.
 
-**C2.** "Region II closed form $g=2R+\sqrt{1-(\pi a/\omega)^2}$ is realised" — **withdrawn.** $\theta^*$ always lies in $(0,\pi/2)$, so that branch is never taken.
+**C2.** "Region II closed form $g=2R+\sqrt{1-(\pi a/\omega)^2}$ is realised" — **withdrawn.** $\theta^\ast$ always lies in $(0,\pi/2)$, so that branch is never taken.
 
 **C3.** "$\mu_c=\pi(a-2)=8.0435$ bounds the partner count" — **false boundary.** The true critical is $\mu_c=7.291687$ (T4). The literal $8.0435$ is where the window $|u|\le1/a$ first spans one full turn; it does not bound the count (measured: $\mu=7.50$ already reaches count $=2$).
 
@@ -16,13 +16,13 @@ Two conventions: entries are dated and numbered (`C` for paper I, `D` for paper 
 
 **C5.** "Rear plateau $=2.2645661696$" — **rounding artefact.** It came from rounding $R_b$ to two decimals; the profile's value is $2.2645486$ (T6).
 
-**C6.** "Valley‑tail band $\delta_0\approx0.01$" and "$\mu=7.75$ stray 4‑counts are exceptional" — **withdrawn.** $T^{**}>1$ there, so a second valley is admissible by construction; the 4‑counts are the expected case.
+**C6.** "Valley‑tail band $\delta_0\approx0.01$" and "$\mu=7.75$ stray 4‑counts are exceptional" — **withdrawn.** $T^{\ast\ast}>1$ there, so a second valley is admissible by construction; the 4‑counts are the expected case.
 
-**C7.** "$R\equiv1$ closed form is a strict upper bound", and "$T^{**}$ agrees exactly with the 361‑point mean" — **self‑retracted.** The agreement is a band‑end alignment coincidence at $\mu=0$; for $\mu>0$ the residual decays with length and does not vanish. The corrected statement is T5.
+**C7.** "$R\equiv1$ closed form is a strict upper bound", and "$T^{\ast\ast}$ agrees exactly with the 361‑point mean" — **self‑retracted.** The agreement is a band‑end alignment coincidence at $\mu=0$; for $\mu>0$ the residual decays with length and does not vanish. The corrected statement is T5.
 
 **C8.** "Global strict concavity upgrades the general‑$R$ threshold to a theorem" — **tested and rejected.** $|\Delta|''$ diverges at the chord‑vanishing points $s_0=k\pi/\omega$, so $F''$ is not everywhere negative. What survives is the two‑sided bracket (L1), not a theorem for general $R$.
 
-**C9.** "Gap ① stays a bracket" — **superseded.** The bracket $D_0\le d^*\le D_2$ is kept only as an analytic check; the value itself is now computed exactly. The window $|u|\le1/a$ ($0.4386$) is shorter than one valley spacing ($\pi/\omega=0.5$), so the objective splits into at most two segments with one stationary point each; each is solved by a one‑dimensional root find to $10^{-15}$, matching a dense $1201$‑point scan to $1.5\times10^{-9}$ over 201 points ($2.5\times10^{-9}$ absolute). The cusps that killed global concavity sit at segment endpoints, which is what makes the split exact. What this is **not**: a closed form (none exists for general $R$) and not a proof — a positive‑curvature sliver next to each cusp covers $0.3$\% of sampled segment interior, so the exactness is numerical. Bracket width re‑measured $1.738\times10^{-3}$ ($0.0896$\% at $s_0\approx3.99$); the earlier $0.0892$\% came from a slightly different $s_0$ grid and is not quoted any more.
+**C9.** "Gap ① stays a bracket" — **superseded.** The bracket $D_0\le d^\ast\le D_2$ is kept only as an analytic check; the value itself is now computed exactly. The window $|u|\le1/a$ ($0.4386$) is shorter than one valley spacing ($\pi/\omega=0.5$), so the objective splits into at most two segments with one stationary point each; each is solved by a one‑dimensional root find to $10^{-15}$, matching a dense $1201$‑point scan to $1.5\times10^{-9}$ over 201 points ($2.5\times10^{-9}$ absolute). The cusps that killed global concavity sit at segment endpoints, which is what makes the split exact. What this is **not**: a closed form (none exists for general $R$) and not a proof — a positive‑curvature sliver next to each cusp covers $0.3$\% of sampled segment interior, so the exactness is numerical. Bracket width re‑measured $1.738\times10^{-3}$ ($0.0896$\% at $s_0\approx3.99$); the earlier $0.0892$\% came from a slightly different $s_0$ grid and is not quoted any more.
 
 **C10.** Naming — the written name is `spiral-band` throughout. The Chinese in‑work name "卍螺旋" stays in book 15 (and in `发布说明.md`, which is the Chinese page); neither paper and neither English front page carries the mark, and `README.md` gains one provenance line saying what it names (a fourfold orthogonal double‑arm structure, nothing else). The release note's title loses its bracket. No file name, directory, or archive name changed, and `C-卍-1` stays the identifier it is in the book.
 
@@ -40,7 +40,7 @@ Two conventions: entries are dated and numbered (`C` for paper I, `D` for paper 
 
 ## 2026-12-28 — text-level fixes at `v0.1` (before any release)
 
-**E1.** Paper I, T3: the constant was written $K=R^{**}\omega$, which makes the two definitions close on each other. Corrected to $K=\omega^2/a^2$, fixed by $\omega$ alone. Check: $R^{**}(0)=0.272419374281$ against a single valley's on‑measure, $1.7\times10^{-16}$; $K^*=\omega_c^2/a^2=8.860900200914$, digit for digit the $K^*$ of T4.
+**E1.** Paper I, T3: the constant was written $K=R^{\ast\ast}\omega$, which makes the two definitions close on each other. Corrected to $K=\omega^2/a^2$, fixed by $\omega$ alone. Check: $R^{\ast\ast}(0)=0.272419374281$ against a single valley's on‑measure, $1.7\times10^{-16}$; $K^\ast=\omega_c^2/a^2=8.860900200914$, digit for digit the $K^\ast$ of T4.
 
 **E2.** Paper I, T5: "$10^{-15}$ on three band lengths" was a $\mu=0$ statement only. At $\mu=6$ the residuals are $-2.3\times10^{-3}$, $-5.1\times10^{-4}$, $+2.1\times10^{-4}$ — decaying in length, not vanishing. Working band $[0.3,7.5]$ sits $+0.7$\% high at $\mu=0$.
 
